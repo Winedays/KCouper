@@ -299,5 +299,6561 @@
       1,
       2
     ]
+  },
+  {
+    "name": "27358-中華電信茶湯",
+    "product_code": "TA10886",
+    "coupon_code": 27358,
+    "price": 35,
+    "items": [
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      },
+      {
+        "name": "玉米濃湯(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 0
+          },
+          {
+            "name": "可樂(中)",
+            "addition_price": 0
+          },
+          {
+            "name": "冰無糖綠茶(中)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 0
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-03-31",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27365-宵夜祭26D",
+    "product_code": "TA10889",
+    "coupon_code": 27365,
+    "price": 35,
+    "items": [
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      },
+      {
+        "name": "玉米濃湯(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 0
+          },
+          {
+            "name": "可樂(中)",
+            "addition_price": 0
+          },
+          {
+            "name": "冰無糖綠茶(中)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 0
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-03-31",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27357-中華電信暖心",
+    "product_code": "TA10885",
+    "coupon_code": 27357,
+    "price": 55,
+    "items": [
+      {
+        "name": "原味蛋撻",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "玉米濃湯(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 0
+          },
+          {
+            "name": "可樂(中)",
+            "addition_price": 0
+          },
+          {
+            "name": "冰無糖綠茶(中)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 0
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-03-31",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27364-宵夜祭26C",
+    "product_code": "TA10888",
+    "coupon_code": 27364,
+    "price": 55,
+    "items": [
+      {
+        "name": "原味蛋撻",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "玉米濃湯(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 0
+          },
+          {
+            "name": "可樂(中)",
+            "addition_price": 0
+          },
+          {
+            "name": "冰無糖綠茶(中)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 0
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-03-31",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27330-宵夜繽紛點",
+    "product_code": "TA10882",
+    "coupon_code": 27330,
+    "price": 59,
+    "items": [
+      {
+        "name": "香酥脆薯(大)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "百事可樂(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "冰無糖綠茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "熱紅茶",
+            "addition_price": 3
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 5
+          },
+          {
+            "name": "冰無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-04-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27410-半額限定",
+    "product_code": "TA10926",
+    "coupon_code": 27410,
+    "price": 79,
+    "items": [
+      {
+        "name": "薯餅",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "香酥脆薯(大)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-05-31",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27355-中華電信快樂",
+    "product_code": "TA10901",
+    "coupon_code": 27355,
+    "price": 98,
+    "items": [
+      {
+        "name": "爆脆無骨雞腿霸(不辣)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "4塊雞塊+小薯",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-04-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27362-宵夜祭26A",
+    "product_code": "TA10903",
+    "coupon_code": 27362,
+    "price": 98,
+    "items": [
+      {
+        "name": "爆脆無骨雞腿霸(不辣)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "4塊雞塊+小薯",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-04-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27329-Cmoney好食雞",
+    "product_code": "TA10876",
+    "coupon_code": 27329,
+    "price": 125,
+    "items": [
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "原味蛋撻",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-17",
+    "end_date": "2027-03-31",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27377-香味四溢1送2",
+    "product_code": "TA10934",
+    "coupon_code": 27377,
+    "price": 131,
+    "items": [
+      {
+        "name": "義式香草紙包雞",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "2塊咔啦脆雞(辣)",
+            "addition_price": 0
+          }
+        ]
+      },
+      {
+        "name": "原味蛋撻",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-06-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27394-宜睿智慧特餐",
+    "product_code": "TA10905",
+    "coupon_code": 27394,
+    "price": 131,
+    "items": [
+      {
+        "name": "義式香草紙包雞",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "2塊咔啦脆雞(辣)",
+            "addition_price": 0
+          }
+        ]
+      },
+      {
+        "name": "原味蛋撻",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-04-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27375-熱銷冠軍",
+    "product_code": "TA10932",
+    "coupon_code": 27375,
+    "price": 135,
+    "items": [
+      {
+        "name": "義式香草紙包雞",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "2塊咔啦脆雞(辣)",
+            "addition_price": 0
+          }
+        ]
+      },
+      {
+        "name": "雞汁風味飯(加量不加價)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "20:00前供應青花椒醬飯",
+            "addition_price": 15
+          },
+          {
+            "name": "20:00前供應蒜香白醬飯",
+            "addition_price": 15
+          }
+        ]
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-06-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27331-Cmoney元氣補給",
+    "product_code": "TA10880",
+    "coupon_code": 27331,
+    "price": 139,
+    "items": [
+      {
+        "name": "義式香草紙包雞",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "2塊咔啦脆雞(辣)",
+            "addition_price": 0
+          }
+        ]
+      },
+      {
+        "name": "2入原味蛋撻",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-01-31",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27389-店長暖心推薦",
+    "product_code": "TA10918",
+    "coupon_code": 27389,
+    "price": 149,
+    "items": [
+      {
+        "name": "義式香草紙包雞",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "2塊咔啦脆雞(辣)",
+            "addition_price": 0
+          }
+        ]
+      },
+      {
+        "name": "原味蛋撻",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "玉米濃湯(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 0
+          },
+          {
+            "name": "可樂(中)",
+            "addition_price": 0
+          },
+          {
+            "name": "冰無糖綠茶(中)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 0
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-04-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27411-炸雞薯薯",
+    "product_code": "TA10927",
+    "coupon_code": 27411,
+    "price": 155,
+    "items": [
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "爆脆無骨雞腿霸(不辣)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "薯餅",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "香酥脆薯(中)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "香酥脆薯(大)",
+            "addition_price": 17
+          }
+        ]
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-05-31",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27343-台塑企業特餐",
+    "product_code": "TA10924",
+    "coupon_code": 27343,
+    "price": 159,
+    "items": [
+      {
+        "name": "義式香草紙包雞",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "2塊咔啦脆雞(辣)",
+            "addition_price": 0
+          }
+        ]
+      },
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-05-31",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27344-台塑企業開春",
+    "product_code": "TA10925",
+    "coupon_code": 27344,
+    "price": 159,
+    "items": [
+      {
+        "name": "咔啦雞腿堡(辣)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "原味蛋撻",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-05-31",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27349-華南永昌堡點",
+    "product_code": "TA10883",
+    "coupon_code": 27349,
+    "price": 159,
+    "items": [
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "咔啦雞腿堡(辣)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "原味蛋撻",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-04-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27356-中華電信食雞",
+    "product_code": "TA10902",
+    "coupon_code": 27356,
+    "price": 159,
+    "items": [
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "上校雞塊8塊",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "香酥脆薯(大)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-04-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27363-宵夜祭26B",
+    "product_code": "TA10904",
+    "coupon_code": 27363,
+    "price": 159,
+    "items": [
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "上校雞塊8塊",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "香酥脆薯(大)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-04-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27412-炸雞花青薯",
+    "product_code": "TA10928",
+    "coupon_code": 27412,
+    "price": 159,
+    "items": [
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "青花椒香麻脆雞(辣)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "薯餅",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "香酥脆薯(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "香酥脆薯(中)",
+            "addition_price": 11
+          },
+          {
+            "name": "香酥脆薯(大)",
+            "addition_price": 28
+          }
+        ]
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-05-31",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27376-超值4件組",
+    "product_code": "TA10933",
+    "coupon_code": 27376,
+    "price": 162,
+    "items": [
+      {
+        "name": "義式香草紙包雞",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "2塊咔啦脆雞(辣)",
+            "addition_price": 0
+          }
+        ]
+      },
+      {
+        "name": "雞汁風味飯(加量不加價)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "20:00前供應青花椒醬飯",
+            "addition_price": 15
+          },
+          {
+            "name": "20:00前供應蒜香白醬飯",
+            "addition_price": 15
+          }
+        ]
+      },
+      {
+        "name": "原味蛋撻",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-06-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27361-秋冬簡單點",
+    "product_code": "TA10937",
+    "coupon_code": 27361,
+    "price": 168,
+    "items": [
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "上校雞塊8塊",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "香酥脆薯(大)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-05-31",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27359-遠雄拉霸暖心",
+    "product_code": "TA10887",
+    "coupon_code": 27359,
+    "price": 173,
+    "items": [
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "咔啦雞腿堡(辣)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "香酥脆薯(中)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "香酥脆薯(大)",
+            "addition_price": 17
+          }
+        ]
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-03-31",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27360-暖心時刻",
+    "product_code": "TA10936",
+    "coupon_code": 27360,
+    "price": 173,
+    "items": [
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "咔啦雞腿堡(辣)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "香酥脆薯(中)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "香酥脆薯(大)",
+            "addition_price": 17
+          }
+        ]
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-05-31",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27372-醫檢師節26B",
+    "product_code": "TA10893",
+    "coupon_code": 27372,
+    "price": 173,
+    "items": [
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "咔啦雞腿堡(辣)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "香酥脆薯(中)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "香酥脆薯(大)",
+            "addition_price": 17
+          }
+        ]
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-03-31",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27388-完美五件組",
+    "product_code": "TA10917",
+    "coupon_code": 27388,
+    "price": 188,
+    "items": [
+      {
+        "name": "義式香草紙包雞",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "2塊咔啦脆雞(辣)",
+            "addition_price": 0
+          }
+        ]
+      },
+      {
+        "name": "雞汁風味飯(加量不加價)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "20:00前供應青花椒醬飯",
+            "addition_price": 15
+          },
+          {
+            "name": "20:00前供應蒜香白醬飯",
+            "addition_price": 15
+          }
+        ]
+      },
+      {
+        "name": "1顆原味蛋撻 +1份香酥脆薯(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-04-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27390-旺紅新春",
+    "product_code": "TA10908",
+    "coupon_code": 27390,
+    "price": 188,
+    "items": [
+      {
+        "name": "義式香草紙包雞",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "2塊咔啦脆雞(辣)",
+            "addition_price": 0
+          }
+        ]
+      },
+      {
+        "name": "4雞塊+原蛋+小薯",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-04-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27392-大吉雙料專家",
+    "product_code": "TA10896",
+    "coupon_code": 27392,
+    "price": 188,
+    "items": [
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "薯餅",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "原味蛋撻",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      },
+      {
+        "name": "玉米濃湯(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 0
+          },
+          {
+            "name": "可樂(中)",
+            "addition_price": 0
+          },
+          {
+            "name": "冰無糖綠茶(中)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 0
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-03-31",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27382-喜歡四件組",
+    "product_code": "TA10911",
+    "coupon_code": 27382,
+    "price": 189,
+    "items": [
+      {
+        "name": "青花椒香麻脆雞(辣)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "義式香草紙包雞",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "2塊咔啦脆雞(辣)",
+            "addition_price": 0
+          }
+        ]
+      },
+      {
+        "name": "香酥脆薯(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "香酥脆薯(中)",
+            "addition_price": 11
+          },
+          {
+            "name": "香酥脆薯(大)",
+            "addition_price": 28
+          }
+        ]
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-04-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27386-能量午晚餐",
+    "product_code": "TA10915",
+    "coupon_code": 27386,
+    "price": 199,
+    "items": [
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "義式香草紙包雞",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "2塊咔啦脆雞(辣)",
+            "addition_price": 0
+          }
+        ]
+      },
+      {
+        "name": "薯餅",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-04-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27391-開年大吉五件",
+    "product_code": "TA10909",
+    "coupon_code": 27391,
+    "price": 199,
+    "items": [
+      {
+        "name": "義式香草紙包雞",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "2塊咔啦脆雞(辣)",
+            "addition_price": 0
+          }
+        ]
+      },
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "薯餅",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "原味蛋撻",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-04-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27378-超澎派5件組",
+    "product_code": "TA10935",
+    "coupon_code": 27378,
+    "price": 210,
+    "items": [
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "義式香草紙包雞",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "2塊咔啦脆雞(辣)",
+            "addition_price": 0
+          }
+        ]
+      },
+      {
+        "name": "4塊上校雞塊+1顆原味蛋撻",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-06-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27379-秋冬能量點",
+    "product_code": "TA10906",
+    "coupon_code": 27379,
+    "price": 210,
+    "items": [
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "義式香草紙包雞",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "2塊咔啦脆雞(辣)",
+            "addition_price": 0
+          }
+        ]
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-04-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27385-超實在推薦",
+    "product_code": "TA10914",
+    "coupon_code": 27385,
+    "price": 212,
+    "items": [
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "義式香草紙包雞",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "2塊咔啦脆雞(辣)",
+            "addition_price": 0
+          }
+        ]
+      },
+      {
+        "name": "4塊上校雞塊+1顆原味蛋撻",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-04-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27387-霸氣享樂餐",
+    "product_code": "TA10916",
+    "coupon_code": 27387,
+    "price": 222,
+    "items": [
+      {
+        "name": "爆脆無骨雞腿霸(不辣)",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "義式香草紙包雞",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "2塊咔啦脆雞(辣)",
+            "addition_price": 0
+          }
+        ]
+      },
+      {
+        "name": "雞汁風味飯(加量不加價)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "20:00前供應青花椒醬飯",
+            "addition_price": 15
+          },
+          {
+            "name": "20:00前供應蒜香白醬飯",
+            "addition_price": 15
+          }
+        ]
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-04-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27354-第一金證券元氣",
+    "product_code": "TA10930",
+    "coupon_code": 27354,
+    "price": 245,
+    "items": [
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "咔啦雞腿堡(辣)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "2入原味蛋撻",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-06-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27374-開年豪邁超值",
+    "product_code": "TA10931",
+    "coupon_code": 27374,
+    "price": 248,
+    "items": [
+      {
+        "name": "義式香草紙包雞",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "2塊咔啦脆雞(辣)",
+            "addition_price": 0
+          }
+        ]
+      },
+      {
+        "name": "爆脆無骨雞腿霸(不辣)",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "4塊上校雞塊+1顆原味蛋撻",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-06-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27384-秋冬好時光",
+    "product_code": "TA10913",
+    "coupon_code": 27384,
+    "price": 263,
+    "items": [
+      {
+        "name": "義式香草紙包雞",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "2塊咔啦脆雞(辣)",
+            "addition_price": 0
+          }
+        ]
+      },
+      {
+        "name": "上校雞塊8塊",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "2入原味蛋撻",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "香酥脆薯(大)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-04-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27371-醫檢師節26A",
+    "product_code": "TA10892",
+    "coupon_code": 27371,
+    "price": 299,
+    "items": [
+      {
+        "name": "義式香草紙包雞",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "2塊咔啦脆雞(辣)",
+            "addition_price": 0
+          }
+        ]
+      },
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "2入原味蛋撻",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "香酥脆薯(大)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-03-31",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27381-繽紛元氣特餐",
+    "product_code": "TA10910",
+    "coupon_code": 27381,
+    "price": 299,
+    "items": [
+      {
+        "name": "義式香草紙包雞",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "2塊咔啦脆雞(辣)",
+            "addition_price": 0
+          }
+        ]
+      },
+      {
+        "name": "爆脆無骨雞腿霸(不辣)",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "咔啦雞腿堡(辣)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "薯餅",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(中)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "可樂(中)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 0
+          },
+          {
+            "name": "熱紅茶",
+            "addition_price": 0
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 0
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 2
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 10
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 14
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-04-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27333-屈臣氏滿意",
+    "product_code": "TA10890",
+    "coupon_code": 27333,
+    "price": 366,
+    "items": [
+      {
+        "name": "義式香草紙包雞",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "2塊咔啦脆雞(辣)",
+            "addition_price": 0
+          }
+        ]
+      },
+      {
+        "name": "原味蛋撻",
+        "count": 6,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "瓶裝百事可樂",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "4杯小可",
+            "addition_price": 0
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-03-31",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27322-苗栗耶誕城繽紛",
+    "product_code": "TA10864",
+    "coupon_code": 27322,
+    "price": 368,
+    "items": [
+      {
+        "name": "義式香草紙包雞",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "2塊咔啦脆雞(辣)",
+            "addition_price": 0
+          }
+        ]
+      },
+      {
+        "name": "原味蛋撻",
+        "count": 6,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "瓶裝百事可樂",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "4杯小可",
+            "addition_price": 0
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-11",
+    "end_date": "2027-01-10",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27326-街口支付元氣",
+    "product_code": "TA10873",
+    "coupon_code": 27326,
+    "price": 368,
+    "items": [
+      {
+        "name": "義式香草紙包雞",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "2塊咔啦脆雞(辣)",
+            "addition_price": 0
+          }
+        ]
+      },
+      {
+        "name": "原味蛋撻",
+        "count": 6,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "瓶裝百事可樂",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "4杯小可",
+            "addition_price": 0
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-17",
+    "end_date": "2027-02-28",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27403-夢幻新春宵夜點",
+    "product_code": "TA10921",
+    "coupon_code": 27403,
+    "price": 369,
+    "items": [
+      {
+        "name": "上校雞塊",
+        "count": 20,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "原味蛋撻",
+        "count": 6,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "蘋果汁",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "瓶裝百事可樂",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "4杯小可",
+            "addition_price": 0
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-04-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27332-Cmoney歲末歡聚",
+    "product_code": "TA10881",
+    "coupon_code": 27332,
+    "price": 388,
+    "items": [
+      {
+        "name": "青花椒香麻脆雞(辣)",
+        "count": 5,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "2入原味蛋撻",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-01-31",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27353-第一金證券開運",
+    "product_code": "TA10929",
+    "coupon_code": 27353,
+    "price": 398,
+    "items": [
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 5,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "4塊上校雞塊+1顆原味蛋撻+10顆雙色轉轉QQ球",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "香酥脆薯(中)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "香酥脆薯(大)",
+            "addition_price": 17
+          }
+        ]
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-06-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27373-醫檢師節26C",
+    "product_code": "TA10894",
+    "coupon_code": 27373,
+    "price": 398,
+    "items": [
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 5,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "4塊上校雞塊+1顆原味蛋撻+10顆雙色轉轉QQ球",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "香酥脆薯(中)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "香酥脆薯(大)",
+            "addition_price": 17
+          }
+        ]
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-03-31",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27393-宜睿智慧派對",
+    "product_code": "TA10895",
+    "coupon_code": 27393,
+    "price": 398,
+    "items": [
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 5,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "4塊上校雞塊+1顆原味蛋撻+10顆雙色轉轉QQ球",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "香酥脆薯(中)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "香酥脆薯(大)",
+            "addition_price": 17
+          }
+        ]
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-03-31",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27383-今日人氣組合",
+    "product_code": "TA10912",
+    "coupon_code": 27383,
+    "price": 429,
+    "items": [
+      {
+        "name": "青花椒香麻脆雞(辣)",
+        "count": 3,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "義式香草紙包雞",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "2塊咔啦脆雞(辣)",
+            "addition_price": 0
+          }
+        ]
+      },
+      {
+        "name": "2入原味蛋撻",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-04-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27399-魔幻聖誕滿意",
+    "product_code": "TA10899",
+    "coupon_code": 27399,
+    "price": 445,
+    "items": [
+      {
+        "name": "上校雞塊",
+        "count": 20,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "原味蛋撻",
+        "count": 6,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "香酥脆薯(大)",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "玉米濃湯(小)",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 0
+          },
+          {
+            "name": "可樂(中)",
+            "addition_price": 0
+          },
+          {
+            "name": "冰無糖綠茶(中)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 0
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-03-31",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27334-屈臣氏薯光",
+    "product_code": "TA10891",
+    "coupon_code": 27334,
+    "price": 479,
+    "items": [
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 3,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "青花椒香麻脆雞(辣)",
+        "count": 3,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "4塊上校雞塊+1顆原味蛋撻+10顆雙色轉轉QQ球",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "香酥脆薯(大)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-03-31",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27327-街口支付繽紛",
+    "product_code": "TA10874",
+    "coupon_code": 27327,
+    "price": 480,
+    "items": [
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 3,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "青花椒香麻脆雞(辣)",
+        "count": 3,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "4塊上校雞塊+1顆原味蛋撻+10顆雙色轉轉QQ球",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "香酥脆薯(大)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-17",
+    "end_date": "2027-02-28",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27342-台塑企業開運",
+    "product_code": "TA10923",
+    "coupon_code": 27342,
+    "price": 480,
+    "items": [
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 3,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "青花椒香麻脆雞(辣)",
+        "count": 3,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "4塊上校雞塊+1顆原味蛋撻+10顆雙色轉轉QQ球",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "香酥脆薯(大)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-05-31",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27350-華南永昌饗宴",
+    "product_code": "TA10884",
+    "coupon_code": 27350,
+    "price": 480,
+    "items": [
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 3,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "青花椒香麻脆雞(辣)",
+        "count": 3,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "4塊上校雞塊+1顆原味蛋撻+10顆雙色轉轉QQ球",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "香酥脆薯(大)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-25",
+    "end_date": "2027-04-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27328-Cmoney大堡足",
+    "product_code": "TA10875",
+    "coupon_code": 27328,
+    "price": 555,
+    "items": [
+      {
+        "name": "花生熔岩咔啦雞腿堡(辣)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "雙層咔啦雞腿堡(辣)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "爆脆無骨雞腿霸(不辣)",
+        "count": 4,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "原味蛋撻",
+        "count": 6,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-17",
+    "end_date": "2027-03-31",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27380-派對時光",
+    "product_code": "TA10907",
+    "coupon_code": 27380,
+    "price": 555,
+    "items": [
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 5,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "義式香草紙包雞",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "2塊咔啦脆雞(辣)",
+            "addition_price": 0
+          }
+        ]
+      },
+      {
+        "name": "2入原味蛋撻",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-04-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27401-戀青花歡聚餐",
+    "product_code": "TA10919",
+    "coupon_code": 27401,
+    "price": 555,
+    "items": [
+      {
+        "name": "青花椒香麻脆雞(辣)",
+        "count": 5,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "2入原味蛋撻",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "黃金超蝦塊",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "鱈魚圈圈",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "雙色轉轉QQ球",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "薯條(大)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-04-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27404-羊運大開",
+    "product_code": "TA10922",
+    "coupon_code": 27404,
+    "price": 555,
+    "items": [
+      {
+        "name": "義式香草紙包雞",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "2塊咔啦脆雞(辣)",
+            "addition_price": 0
+          }
+        ]
+      },
+      {
+        "name": "爆脆無骨雞腿霸(不辣)",
+        "count": 4,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "原味蛋撻",
+        "count": 6,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-04-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27400-聖誕最Hi新年",
+    "product_code": "TA10900",
+    "coupon_code": 27400,
+    "price": 568,
+    "items": [
+      {
+        "name": "義式香草紙包雞",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "2塊咔啦脆雞(辣)",
+            "addition_price": 0
+          }
+        ]
+      },
+      {
+        "name": "爆脆無骨雞腿霸(不辣)",
+        "count": 4,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "原味蛋撻",
+        "count": 6,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "玉米濃湯(小)",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 0
+          },
+          {
+            "name": "可樂(中)",
+            "addition_price": 0
+          },
+          {
+            "name": "冰無糖綠茶(中)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 0
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-03-31",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27397-聖誕新年節",
+    "product_code": "TA10897",
+    "coupon_code": 27397,
+    "price": 598,
+    "items": [
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 5,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "原味蛋撻",
+        "count": 6,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "黃金超蝦塊",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "鱈魚圈圈",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "雙色轉轉QQ球",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "薯條(大)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "玉米濃湯(小)",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 0
+          },
+          {
+            "name": "可樂(中)",
+            "addition_price": 0
+          },
+          {
+            "name": "冰無糖綠茶(中)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 0
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-03-31",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27402-新春有您歡聚點",
+    "product_code": "TA10920",
+    "coupon_code": 27402,
+    "price": 629,
+    "items": [
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "爆脆無骨雞腿霸(不辣)",
+        "count": 5,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "2入原味蛋撻",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "上校雞塊8塊",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "雙色轉轉QQ球",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "薯條(大)",
+        "count": 3,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "無糖綠茶(小)",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "百事可樂(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "七喜(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "阿薩姆無糖紅茶(小)",
+            "addition_price": 0
+          },
+          {
+            "name": "經典熱奶茶(小)",
+            "addition_price": 2
+          },
+          {
+            "name": "無糖綠茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "百事可樂(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "七喜(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "阿薩姆無糖紅茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 5
+          },
+          {
+            "name": "經典熱奶茶(中)",
+            "addition_price": 5
+          },
+          {
+            "name": "蘋果汁",
+            "addition_price": 7
+          },
+          {
+            "name": "玉米濃湯(小)",
+            "addition_price": 7
+          },
+          {
+            "name": "蜂蜜風味紅茶",
+            "addition_price": 15
+          },
+          {
+            "name": "玉米濃湯(大)",
+            "addition_price": 19
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-04-30",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27398-YA誕繽紛新年",
+    "product_code": "TA10898",
+    "coupon_code": 27398,
+    "price": 638,
+    "items": [
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 3,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "青花椒香麻脆雞(辣)",
+        "count": 3,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "原味蛋撻",
+        "count": 6,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "上校雞塊8塊",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "雙色轉轉QQ球",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "香酥脆薯(中)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "玉米濃湯(小)",
+        "count": 2,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "經典冰奶茶",
+            "addition_price": 0
+          },
+          {
+            "name": "可樂(中)",
+            "addition_price": 0
+          },
+          {
+            "name": "冰無糖綠茶(中)",
+            "addition_price": 0
+          },
+          {
+            "name": "立頓檸檬風味紅茶(中)",
+            "addition_price": 0
+          }
+        ]
+      }
+    ],
+    "start_date": "2026-11-24",
+    "end_date": "2027-03-31",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      2
+    ]
+  },
+  {
+    "name": "27323-苗栗耶誕城派對",
+    "product_code": "TA10865",
+    "coupon_code": 27323,
+    "price": 899,
+    "items": [
+      {
+        "name": "青花椒香麻脆雞(辣)",
+        "count": 6,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "咔啦脆雞(辣)",
+        "count": 6,
+        "addition_price": 0,
+        "flavors": [
+          {
+            "name": "爆脆雞",
+            "addition_price": 0
+          },
+          {
+            "name": "青花椒香麻脆雞(辣)",
+            "addition_price": 7
+          }
+        ]
+      },
+      {
+        "name": "原味蛋撻",
+        "count": 12,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "黃金超蝦塊",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "鱈魚圈圈",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "雙色轉轉QQ球",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      },
+      {
+        "name": "薯條(大)",
+        "count": 1,
+        "addition_price": 0,
+        "flavors": []
+      }
+    ],
+    "start_date": "2026-11-10",
+    "end_date": "2027-01-10",
+    "meal_periods": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "order_types": [
+      1,
+      2
+    ]
   }
 ]
