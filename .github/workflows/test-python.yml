@@ -1,0 +1,46 @@
+name: Python Unit Tests
+
+on:
+  push:
+    paths:
+      - 'script/**'
+      - 'Pipfile'
+      - 'Pipfile.lock'
+      - '.github/workflows/test-python.yml'
+  pull_request:
+    paths:
+      - 'script/**'
+      - 'Pipfile'
+      - 'Pipfile.lock'
+      - '.github/workflows/test-python.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  python-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Install pipenv
+        run: pipx install pipenv
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pipenv'
+
+      - name: Install dependencies
+        run: pipenv install
+
+      - name: Run Python unit tests
+        run: pipenv run python -m unittest discover -s script/tests -t script -v
