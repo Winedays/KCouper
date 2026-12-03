@@ -29,7 +29,7 @@ def get_single_produce_data(session: requests.Session) -> dict:
     menu_ids = []
     titles = {'炸雞/紙包雞', '漢堡/飯', '蛋撻', '點心/飲料', '早餐'}
     for _menu in resp.get('Data', {}).get('Menu', []):
-        if _menu.get('Title', '') in titles:
+        if ''.join(_menu.get('Title', '').split()) in titles:
             menu_ids.append(_menu.get('MenuID'))
     if len(menu_ids) != len(titles):
         raise ValueError(f'menu not found, menu_ids: {menu_ids}')
