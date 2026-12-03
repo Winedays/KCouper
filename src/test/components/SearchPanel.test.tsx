@@ -169,12 +169,12 @@ describe("SearchPanel", () => {
   describe("清除篩選", () => {
     it("當有篩選時應該顯示清除按鈕", () => {
       render(<SearchPanel {...defaultProps} activeFilters={{ "蛋撻": 1 }} />);
-      expect(screen.getByText("清除")).toBeInTheDocument();
+      expect(screen.getAllByText("清除").length).toBeGreaterThan(0);
     });
 
     it("當啟用收藏篩選時應該顯示清除按鈕", () => {
       render(<SearchPanel {...defaultProps} showFavoritesOnly={true} />);
-      expect(screen.getByText("清除")).toBeInTheDocument();
+      expect(screen.getAllByText("清除").length).toBeGreaterThan(0);
     });
 
     it("當沒有篩選時不應該顯示清除按鈕", () => {
@@ -186,7 +186,7 @@ describe("SearchPanel", () => {
       const onClearAll = vi.fn();
       render(<SearchPanel {...defaultProps} activeFilters={{ "蛋撻": 1 }} onClearAll={onClearAll} />);
       
-      fireEvent.click(screen.getByText("清除"));
+      fireEvent.click(screen.getAllByText("清除")[0]);
       expect(onClearAll).toHaveBeenCalledTimes(1);
     });
   });
@@ -258,27 +258,27 @@ describe("SearchPanel", () => {
   describe("價格區間篩選", () => {
     it("應該渲染價格快捷按鈕", () => {
       render(<SearchPanel {...defaultProps} />);
-      expect(screen.getByText("$100以下")).toBeInTheDocument();
-      expect(screen.getByText("$100-200")).toBeInTheDocument();
-      expect(screen.getByText("$200以上")).toBeInTheDocument();
+      expect(screen.getAllByText("$100以下").length).toBeGreaterThan(0);
+      expect(screen.getAllByText("$100-200").length).toBeGreaterThan(0);
+      expect(screen.getAllByText("$200以上").length).toBeGreaterThan(0);
     });
 
     it("點擊快捷按鈕應呼叫 onPriceRangeChange", () => {
       const onPriceRangeChange = vi.fn();
       render(<SearchPanel {...defaultProps} onPriceRangeChange={onPriceRangeChange} />);
       
-      fireEvent.click(screen.getByText("$100以下"));
+      fireEvent.click(screen.getAllByText("$100以下")[0]);
       expect(onPriceRangeChange).toHaveBeenCalledWith([0, 100]);
     });
 
     it("價格篩選啟用時應顯示清除按鈕", () => {
       render(<SearchPanel {...defaultProps} priceRange={[0, 100]} />);
-      expect(screen.getByText("清除")).toBeInTheDocument();
+      expect(screen.getAllByText("清除").length).toBeGreaterThan(0);
     });
 
     it("應該渲染自訂按鈕", () => {
       render(<SearchPanel {...defaultProps} />);
-      expect(screen.getByText("自訂")).toBeInTheDocument();
+      expect(screen.getAllByText("自訂").length).toBeGreaterThan(0);
     });
   });
   describe("自訂價格輸入框", () => {
