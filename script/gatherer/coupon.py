@@ -18,6 +18,8 @@ EXCLUDE_NAMES = frozenset(
     _name.strip()
     for _name in os.getenv('EXCLUDE_NAMES', '').split(',')
 )
+INACTIVE_PERIOD_MSG = '您輸入的代碼非活動期間，謝謝!'
+INVALID_TIME_MSG = '非兌換時段'
 
 
 def normalize_name(name: str) -> str:
@@ -75,6 +77,77 @@ def convert_coupon_data(data: dict, coupon_code: str, meal_periods: list, order_
     }
 
 
+def _check_coupon_product(
+    session: requests.Session,
+    coupon_code: str,
+    date: str,
+    order_type: int,
+    period: int,
+) -> tuple[bool, str]:
+    resp = api_caller(
+        session,
+        'https://olo-api.kfcclub.com.tw/customer/v1/checkCouponProduct',
+        {
+            'orderDate': date,
+            'orderType': f'{order_type}',
+            'mealPeriod': f'{period}',
+            'shopCode': SHOP_CODE,
+            'couponCode': coupon_code,
+            'memberId': '',
+        },
+        'check voucher valid',
+    )
+    if resp.get('Message') == 'OK' and resp.get('Success') is True:
+        return True, ''
+    return False, resp.get('Message') or ''
+
+
+def _probe_order_type_periods(
+    session: requests.Session,
+    coupon_code: str,
+    date: str,
+    order_type: int,
+) -> tuple[list[int], set[str], bool]:
+    valid_periods = []
+    fail_messages = set()
+    for period in range(1, 6):
+        is_valid, msg = _check_coupon_product(session, coupon_code, date, order_type, period)
+        if is_valid:
+            valid_periods.append(period)
+        else:
+            fail_messages.add(msg)
+            if msg == INACTIVE_PERIOD_MSG:
+                return [], fail_messages, True
+    return valid_periods, fail_messages, False
+
+
+def _resolve_periods_and_order_types(
+    session: requests.Session,
+    coupon_code: str,
+    date: str,
+) -> tuple[list[int], list[int], set[str]]:
+    valid_periods, fail_messages, is_inactive = _probe_order_type_periods(
+        session, coupon_code, date, 2
+    )
+    if is_inactive:
+        return [], [], fail_messages
+
+    if valid_periods:
+        delivery_ok, _ = _check_coupon_product(session, coupon_code, date, 1, valid_periods[0])
+        return valid_periods, [1, 2] if delivery_ok else [2], fail_messages
+
+    if fail_messages == {INVALID_TIME_MSG}:
+        return [], [], fail_messages
+
+    delivery_periods, delivery_fails, delivery_inactive = _probe_order_type_periods(
+        session, coupon_code, date, 1
+    )
+    fail_messages |= delivery_fails
+    if delivery_inactive or not delivery_periods:
+        return [], [], fail_messages
+    return delivery_periods, [1], fail_messages
+
+
 def get_coupon_data(session: requests.Session, coupon_code: str):
     resp = api_caller(
         session,
@@ -106,29 +179,10 @@ def get_coupon_data(session: requests.Session, coupon_code: str):
         return None, [], []
 
     date = datetime.now(timezone(timedelta(hours=8))).strftime('%Y/%m/%d')
-    valid_combos = []
-    fail_messages = set()
-    for order_type in (1, 2):
-        for period in range(1, 6):
-            resp = api_caller(
-                session,
-                'https://olo-api.kfcclub.com.tw/customer/v1/checkCouponProduct',
-                {
-                    'orderDate': date,
-                    'orderType': f'{order_type}',
-                    'mealPeriod': f'{period}',
-                    'shopCode': SHOP_CODE,
-                    'couponCode': coupon_code,
-                    'memberId': '',
-                },
-                'check voucher valid',
-            )
-            if resp.get('Message') == 'OK' and resp.get('Success') is True:
-                valid_combos.append((order_type, period))
-            else:
-                fail_messages.add(resp.get('Message') or '')
-
-    if not valid_combos:
+    valid_periods, order_types, fail_messages = _resolve_periods_and_order_types(
+        session, coupon_code, date
+    )
+    if not valid_periods:
         LOG.debug(
             'coupon code(%s) is invalid in all periods '
             '(product_code=%s, date=%s, messages=%s)',
@@ -137,8 +191,9 @@ def get_coupon_data(session: requests.Session, coupon_code: str):
         return None, [], []
 
     food_data = None
+    query_order_type = 2 if 2 in order_types else 1
 
-    for order_type, period in list(valid_combos):
+    for period in list(valid_periods):
         resp = api_caller(
             session,
             'https://olo-api.kfcclub.com.tw/menu/v1/GetQueryFoodDetail',
@@ -147,7 +202,7 @@ def get_coupon_data(session: requests.Session, coupon_code: str):
                 'fcode': product_code,
                 'menuid': '',
                 'mealperiod': f'{period}',
-                'ordertype': f'{order_type}',
+                'ordertype': f'{query_order_type}',
                 'orderdate': date,
             },
             'get voucher food',
@@ -162,9 +217,9 @@ def get_coupon_data(session: requests.Session, coupon_code: str):
             food_data = data
             break
 
-        valid_combos.remove((order_type, period))
+        valid_periods.remove(period)
 
-    if not food_data or not valid_combos:
+    if not food_data or not valid_periods:
         LOG.debug(
             'coupon code(%s) is invalid '
             '(food detail is null for all periods, product_code=%s, date=%s)',
@@ -172,9 +227,7 @@ def get_coupon_data(session: requests.Session, coupon_code: str):
         )
         return None, [], []
 
-    meal_periods = sorted({period for _, period in valid_combos})
-    order_types = sorted({order_type for order_type, _ in valid_combos})
-    return food_data, meal_periods, order_types
+    return food_data, sorted(valid_periods), order_types
 
 
 def query_coupon(quick=False):

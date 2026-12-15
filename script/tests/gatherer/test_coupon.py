@@ -41,13 +41,65 @@ class TestGathererIntegration(unittest.TestCase):
         self.assertEqual(queue[0]['coupon_code'], 24692)
 
 
+class TestProbeOrderTypePeriods(unittest.TestCase):
+    """Test single order_type period probing and inactive early exit."""
+
+    PERIOD_OK = {'Success': True, 'Message': 'OK'}
+    INVALID_TIME = {'Success': False, 'Message': '非兌換時段'}
+    INACTIVE = {'Success': False, 'Message': '您輸入的代碼非活動期間，謝謝!'}
+
+    def test_probe_collects_valid_periods_and_fail_messages(self):
+        mock_session = MagicMock()
+        mock_session.post.return_value.status_code = 200
+        mock_session.post.return_value.json.side_effect = [
+            self.INVALID_TIME,
+            self.PERIOD_OK,
+            self.PERIOD_OK,
+            self.INVALID_TIME,
+            self.INVALID_TIME,
+        ]
+
+        valid_periods, fail_messages, is_inactive = (
+            gatherer_coupon._probe_order_type_periods(  # pylint: disable=protected-access
+                mock_session, '16070', '2026/12/16', 2
+            )
+        )
+
+        self.assertEqual(valid_periods, [2, 3])
+        self.assertEqual(fail_messages, {'非兌換時段'})
+        self.assertFalse(is_inactive)
+        self.assertEqual(mock_session.post.call_count, 5)
+
+    def test_probe_stops_immediately_on_inactive_period_message(self):
+        mock_session = MagicMock()
+        mock_session.post.return_value.status_code = 200
+        mock_session.post.return_value.json.side_effect = [
+            self.INACTIVE,
+            self.PERIOD_OK,
+        ]
+
+        valid_periods, fail_messages, is_inactive = (
+            gatherer_coupon._probe_order_type_periods(  # pylint: disable=protected-access
+                mock_session, '50549', '2026/12/16', 2
+            )
+        )
+
+        self.assertEqual(valid_periods, [])
+        self.assertEqual(fail_messages, {'您輸入的代碼非活動期間，謝謝!'})
+        self.assertTrue(is_inactive)
+        self.assertEqual(mock_session.post.call_count, 1)
+
+
 class TestGetCouponDataOrderTypes(unittest.TestCase):
-    """Test order type detection in get_coupon_data."""
+    """Test order type detection and early-exit optimization in get_coupon_data."""
 
     FOOD_DATA = {'FoodDetail': []}
     VOUCHER_OK = {'Success': True, 'Message': 'OK', 'Data': {'productCode': 'TA9926'}}
     PERIOD_OK = {'Success': True, 'Message': 'OK'}
     PERIOD_FAIL = {'Success': False, 'Message': 'invalid'}
+    INVALID_TIME = {'Success': False, 'Message': '非兌換時段'}
+    PICKUP_ONLY = {'Success': False, 'Message': '您輸入的代碼限預訂快取使用，謝謝!'}
+    INACTIVE = {'Success': False, 'Message': '您輸入的代碼非活動期間，謝謝!'}
     FOOD_OK = {'Success': True, 'Message': 'OK', 'Data': FOOD_DATA}
     FOOD_NULL = {'Success': True, 'Message': 'OK', 'Data': None}
     FOOD_ERROR = {'Success': False, 'Message': 'error'}
@@ -57,8 +109,8 @@ class TestGetCouponDataOrderTypes(unittest.TestCase):
         mock_session.post.return_value.status_code = 200
         mock_session.post.return_value.json.side_effect = (
             [self.VOUCHER_OK]
-            + [self.PERIOD_FAIL] * 5
-            + [self.PERIOD_FAIL, self.PERIOD_OK, self.PERIOD_OK, self.PERIOD_OK, self.PERIOD_OK]
+            + [self.INVALID_TIME, self.PERIOD_OK, self.PERIOD_OK, self.PERIOD_OK, self.PERIOD_OK]
+            + [self.PICKUP_ONLY]
             + [self.FOOD_OK]
         )
 
@@ -69,17 +121,20 @@ class TestGetCouponDataOrderTypes(unittest.TestCase):
         self.assertEqual(food_data, self.FOOD_DATA)
         self.assertEqual(meal_periods, [2, 3, 4, 5])
         self.assertEqual(order_types, [2])
+        self.assertEqual(mock_session.post.call_count, 8)
+        delivery_probe = mock_session.post.call_args_list[6].kwargs['json']
+        self.assertEqual((delivery_probe['orderType'], delivery_probe['mealPeriod']), ('1', '2'))
         food_body = mock_session.post.call_args.kwargs['json']
         self.assertEqual((food_body['ordertype'], food_body['mealperiod']), ('2', '2'))
 
     def test_get_coupon_data_delivery_and_pickup_returns_order_types_1_and_2(self):
-        period_results = [
-            self.PERIOD_FAIL, self.PERIOD_OK, self.PERIOD_OK, self.PERIOD_OK, self.PERIOD_OK
-        ]
         mock_session = MagicMock()
         mock_session.post.return_value.status_code = 200
         mock_session.post.return_value.json.side_effect = (
-            [self.VOUCHER_OK] + period_results * 2 + [self.FOOD_OK]
+            [self.VOUCHER_OK]
+            + [self.INVALID_TIME, self.PERIOD_OK, self.PERIOD_OK, self.PERIOD_OK, self.PERIOD_OK]
+            + [self.PERIOD_OK]
+            + [self.FOOD_OK]
         )
 
         food_data, meal_periods, order_types = gatherer_coupon.get_coupon_data(
@@ -89,27 +144,83 @@ class TestGetCouponDataOrderTypes(unittest.TestCase):
         self.assertEqual(food_data, self.FOOD_DATA)
         self.assertEqual(meal_periods, [2, 3, 4, 5])
         self.assertEqual(order_types, [1, 2])
-        self.assertEqual(mock_session.post.call_count, 12)
+        self.assertEqual(mock_session.post.call_count, 8)
+        delivery_probe = mock_session.post.call_args_list[6].kwargs['json']
+        self.assertEqual((delivery_probe['orderType'], delivery_probe['mealPeriod']), ('1', '2'))
         food_body = mock_session.post.call_args.kwargs['json']
-        self.assertEqual((food_body['ordertype'], food_body['mealperiod']), ('1', '2'))
+        self.assertEqual((food_body['ordertype'], food_body['mealperiod']), ('2', '2'))
 
-    def test_get_coupon_data_periods_differ_by_order_type_returns_union(self):
+    def test_get_coupon_data_inactive_period_early_returns_on_first_check(self):
+        mock_session = MagicMock()
+        mock_session.post.return_value.status_code = 200
+        mock_session.post.return_value.json.side_effect = [
+            self.VOUCHER_OK,
+            self.INACTIVE,
+        ]
+
+        result = gatherer_coupon.get_coupon_data(mock_session, '50549')
+
+        self.assertEqual(result, (None, [], []))
+        self.assertEqual(mock_session.post.call_count, 2)
+
+    def test_get_coupon_data_all_invalid_time_skips_delivery_fallback(self):
+        mock_session = MagicMock()
+        mock_session.post.return_value.status_code = 200
+        mock_session.post.return_value.json.side_effect = (
+            [self.VOUCHER_OK] + [self.INVALID_TIME] * 5
+        )
+
+        result = gatherer_coupon.get_coupon_data(mock_session, '16070')
+
+        self.assertEqual(result, (None, [], []))
+        self.assertEqual(mock_session.post.call_count, 6)
+
+    def test_get_coupon_data_delivery_only_fallback_succeeds(self):
+        delivery_only_msg = {'Success': False, 'Message': '限外送使用'}
         mock_session = MagicMock()
         mock_session.post.return_value.status_code = 200
         mock_session.post.return_value.json.side_effect = (
             [self.VOUCHER_OK]
-            + [
-                self.PERIOD_OK, self.PERIOD_FAIL, self.PERIOD_FAIL, self.PERIOD_FAIL,
-                self.PERIOD_FAIL
-            ]
-            + [self.PERIOD_FAIL, self.PERIOD_OK, self.PERIOD_OK, self.PERIOD_FAIL, self.PERIOD_FAIL]
+            + [delivery_only_msg] * 5
+            + [self.INVALID_TIME, self.PERIOD_OK, self.PERIOD_OK, self.INVALID_TIME,
+               self.INVALID_TIME]
             + [self.FOOD_OK]
         )
 
-        _, meal_periods, order_types = gatherer_coupon.get_coupon_data(mock_session, '16070')
+        food_data, meal_periods, order_types = gatherer_coupon.get_coupon_data(
+            mock_session, '99999'
+        )
 
-        self.assertEqual(meal_periods, [1, 2, 3])
-        self.assertEqual(order_types, [1, 2])
+        self.assertEqual(food_data, self.FOOD_DATA)
+        self.assertEqual(meal_periods, [2, 3])
+        self.assertEqual(order_types, [1])
+        self.assertEqual(mock_session.post.call_count, 12)
+        food_body = mock_session.post.call_args.kwargs['json']
+        self.assertEqual((food_body['ordertype'], food_body['mealperiod']), ('1', '2'))
+
+    def test_get_coupon_data_delivery_fallback_inactive_merges_messages(self):
+        delivery_only_msg = {'Success': False, 'Message': '限外送使用'}
+        mock_session = MagicMock()
+        mock_session.post.return_value.status_code = 200
+        mock_session.post.return_value.json.side_effect = (
+            [self.VOUCHER_OK]
+            + [delivery_only_msg] * 5
+            + [self.INACTIVE]
+        )
+
+        with self.assertLogs('kcouper', level='DEBUG') as logs:
+            result = gatherer_coupon.get_coupon_data(mock_session, '99998')
+
+        self.assertEqual(result, (None, [], []))
+        self.assertEqual(mock_session.post.call_count, 7)
+        self.assertTrue(
+            any(
+                'coupon code(99998) is invalid in all periods' in line
+                and 'product_code=TA9926' in line
+                and "messages=['您輸入的代碼非活動期間，謝謝!', '限外送使用']" in line
+                for line in logs.output
+            )
+        )
 
     def test_get_coupon_data_invalid_in_all_combinations_returns_none(self):
         mock_session = MagicMock()
@@ -128,8 +239,8 @@ class TestGetCouponDataOrderTypes(unittest.TestCase):
         mock_session.post.return_value.status_code = 200
         mock_session.post.return_value.json.side_effect = (
             [self.VOUCHER_OK]
-            + [self.PERIOD_FAIL] * 5
             + [self.PERIOD_FAIL, self.PERIOD_OK, self.PERIOD_OK, self.PERIOD_FAIL, self.PERIOD_FAIL]
+            + [self.PICKUP_ONLY]
             + [self.FOOD_NULL, self.FOOD_OK]
         )
 
@@ -143,8 +254,8 @@ class TestGetCouponDataOrderTypes(unittest.TestCase):
         mock_session.post.return_value.status_code = 200
         mock_session.post.return_value.json.side_effect = (
             [self.VOUCHER_OK]
-            + [self.PERIOD_FAIL] * 5
             + [self.PERIOD_FAIL, self.PERIOD_OK, self.PERIOD_OK, self.PERIOD_OK, self.PERIOD_OK]
+            + [self.PICKUP_ONLY]
             + [self.FOOD_ERROR]
         )
 
@@ -170,16 +281,17 @@ class TestGetCouponDataOrderTypes(unittest.TestCase):
     def test_get_coupon_data_logs_invalid_periods_messages(self):
         mock_session = MagicMock()
         mock_session.post.return_value.status_code = 200
-        mock_session.post.return_value.json.side_effect = (
-            [self.VOUCHER_OK]
-            + [{'Success': False, 'Message': '非兌換時段'}] * 2
-            + [{'Success': False, 'Message': '您輸入的代碼非活動期間，謝謝!'}] * 8
-        )
+        mock_session.post.return_value.json.side_effect = [
+            self.VOUCHER_OK,
+            self.INVALID_TIME,
+            self.INACTIVE,
+        ]
 
         with self.assertLogs('kcouper', level='DEBUG') as logs:
             result = gatherer_coupon.get_coupon_data(mock_session, '50550')
 
         self.assertEqual(result, (None, [], []))
+        self.assertEqual(mock_session.post.call_count, 3)
         self.assertTrue(
             any(
                 'coupon code(50550) is invalid in all periods' in line
@@ -194,8 +306,9 @@ class TestGetCouponDataOrderTypes(unittest.TestCase):
         mock_session.post.return_value.status_code = 200
         mock_session.post.return_value.json.side_effect = (
             [self.VOUCHER_OK]
-            + [self.PERIOD_FAIL] * 9
+            + [self.PERIOD_FAIL] * 4
             + [self.PERIOD_OK]
+            + [self.PICKUP_ONLY]
             + [self.FOOD_NULL]
         )
 
