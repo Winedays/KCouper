@@ -151,6 +151,65 @@ class TestGetCouponDataOrderTypes(unittest.TestCase):
         with self.assertRaisesRegex(Exception, 'get voucher food response error'):
             gatherer_coupon.get_coupon_data(mock_session, '16070')
 
+    def test_get_coupon_data_logs_invalid_voucher_message(self):
+        mock_session = MagicMock()
+        mock_session.post.return_value.status_code = 200
+        mock_session.post.return_value.json.return_value = {
+            'Success': False,
+            'Message': '無效的票劵',
+        }
+
+        with self.assertLogs('kcouper', level='DEBUG') as logs:
+            result = gatherer_coupon.get_coupon_data(mock_session, '16070')
+
+        self.assertEqual(result, (None, [], []))
+        self.assertTrue(
+            any('coupon code(16070) is invalid, message: 無效的票劵' in line for line in logs.output)
+        )
+
+    def test_get_coupon_data_logs_invalid_periods_messages(self):
+        mock_session = MagicMock()
+        mock_session.post.return_value.status_code = 200
+        mock_session.post.return_value.json.side_effect = (
+            [self.VOUCHER_OK]
+            + [{'Success': False, 'Message': '非兌換時段'}] * 2
+            + [{'Success': False, 'Message': '您輸入的代碼非活動期間，謝謝!'}] * 8
+        )
+
+        with self.assertLogs('kcouper', level='DEBUG') as logs:
+            result = gatherer_coupon.get_coupon_data(mock_session, '50550')
+
+        self.assertEqual(result, (None, [], []))
+        self.assertTrue(
+            any(
+                'coupon code(50550) is invalid in all periods' in line
+                and 'product_code=TA9926' in line
+                and "messages=['您輸入的代碼非活動期間，謝謝!', '非兌換時段']" in line
+                for line in logs.output
+            )
+        )
+
+    def test_get_coupon_data_logs_null_food_detail(self):
+        mock_session = MagicMock()
+        mock_session.post.return_value.status_code = 200
+        mock_session.post.return_value.json.side_effect = (
+            [self.VOUCHER_OK]
+            + [self.PERIOD_FAIL] * 9
+            + [self.PERIOD_OK]
+            + [self.FOOD_NULL]
+        )
+
+        with self.assertLogs('kcouper', level='DEBUG') as logs:
+            result = gatherer_coupon.get_coupon_data(mock_session, '16070')
+
+        self.assertEqual(result, (None, [], []))
+        self.assertTrue(
+            any(
+                'food detail is null for all periods, product_code=TA9926' in line
+                for line in logs.output
+            )
+        )
+
 
 class TestConvertCouponData(unittest.TestCase):
     """Test convert_coupon_data output."""

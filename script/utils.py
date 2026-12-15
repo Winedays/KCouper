@@ -11,10 +11,20 @@ USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTM
 
 def get_logger() -> logging.Logger:
     FORMAT = '[%(levelname)s] %(asctime)s %(filename)s(%(lineno)d): %(message)s'
-    fileHandler = logging.FileHandler('debug.log', mode='w')
+    formatter = logging.Formatter(FORMAT)
+    fileHandler = logging.FileHandler('debug.log', mode='w', encoding='utf-8')
+    fileHandler.setLevel(logging.DEBUG)
+    fileHandler.setFormatter(formatter)
     streamHandler = logging.StreamHandler(sys.stdout)
-    logging.basicConfig(level=logging.INFO, format=FORMAT, handlers=[fileHandler, streamHandler])
-    return logging.getLogger('kcouper')
+    streamHandler.setLevel(logging.INFO)
+    streamHandler.setFormatter(formatter)
+    logger = logging.getLogger('kcouper')
+    logger.setLevel(logging.DEBUG)
+    logger.propagate = False
+    logger.handlers.clear()
+    logger.addHandler(fileHandler)
+    logger.addHandler(streamHandler)
+    return logger
 
 
 LOG = get_logger()

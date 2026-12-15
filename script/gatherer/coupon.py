@@ -92,7 +92,7 @@ def get_coupon_data(session: requests.Session, coupon_code: str):
     # { "Success": true, "Message": "OK", "Data": { "itemType": "I", "amount": null, "productCode": "TA5484", "balance": null, "discountAmount": null, "voucherType": "C", "voucherId": "5575", "version": "6", "voucherCode": "24693", "productName": "24693-中華電信歡迎" } }
     msg = resp.get('Message', '')
     if msg == '無效的票劵' or msg.startswith('此優惠代碼目前無法使用'):
-        LOG.debug('coupon code(%s) is invalid', coupon_code)
+        LOG.debug('coupon code(%s) is invalid, message: %s', coupon_code, msg)
         return None, [], []
     if msg != 'OK' or not resp.get('Success'):
         msg = f'get voucher info response error, coupon code {coupon_code}, json: {resp}'
@@ -107,6 +107,7 @@ def get_coupon_data(session: requests.Session, coupon_code: str):
 
     date = datetime.now(timezone(timedelta(hours=8))).strftime('%Y/%m/%d')
     valid_combos = []
+    fail_messages = set()
     for order_type in (1, 2):
         for period in range(1, 6):
             resp = api_caller(
@@ -124,9 +125,15 @@ def get_coupon_data(session: requests.Session, coupon_code: str):
             )
             if resp.get('Message') == 'OK' and resp.get('Success') is True:
                 valid_combos.append((order_type, period))
+            else:
+                fail_messages.add(resp.get('Message') or '')
 
     if not valid_combos:
-        LOG.debug('coupon code(%s) is invalid in all periods', coupon_code)
+        LOG.debug(
+            'coupon code(%s) is invalid in all periods '
+            '(product_code=%s, date=%s, messages=%s)',
+            coupon_code, product_code, date, sorted(fail_messages),
+        )
         return None, [], []
 
     food_data = None
@@ -158,7 +165,11 @@ def get_coupon_data(session: requests.Session, coupon_code: str):
         valid_combos.remove((order_type, period))
 
     if not food_data or not valid_combos:
-        LOG.debug('coupon code(%s) is invalid (food detail is null for all periods)', coupon_code)
+        LOG.debug(
+            'coupon code(%s) is invalid '
+            '(food detail is null for all periods, product_code=%s, date=%s)',
+            coupon_code, product_code, date,
+        )
         return None, [], []
 
     meal_periods = sorted({period for _, period in valid_combos})
@@ -208,6 +219,10 @@ def query_coupon(quick=False):
                 continue
             if food_data:
                 coupon_by_code[coupon_code] = food_data
+                LOG.info(
+                    'got coupon %d: %s (price=%d)',
+                    coupon_code, food_data['name'], food_data['price'],
+                )
             time.sleep(0.3)
         time.sleep(30)
 
