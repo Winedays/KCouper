@@ -42,7 +42,7 @@ kfc_coupon/
 
 ### 環境需求
 
-- Node.js `>= 20.0.0`（可參考 `.nvmrc`）
+- Node.js `>= 24.15.0`（可參考 `.nvmrc`）
 - Python `3.12` 與 `pipenv`（見 `Pipfile`）
 
 ### 前端開發與測試
