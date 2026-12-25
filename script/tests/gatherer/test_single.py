@@ -1,9 +1,14 @@
 """Unit tests for gatherer.single."""
 
+import json
+import os
+import shutil
+import tempfile
 import unittest
-from unittest.mock import MagicMock
+from pathlib import Path
+from unittest.mock import MagicMock, patch
 
-from gatherer.single import get_single_produce_data
+from gatherer.single import get_single_produce_data, query_single_produce
 
 
 class TestGetSingleProduceData(unittest.TestCase):
@@ -84,6 +89,34 @@ class TestGetSingleProduceData(unittest.TestCase):
 
         with self.assertRaisesRegex(ValueError, 'menu not found'):
             get_single_produce_data(mock_session)
+
+
+class TestQuerySingleProduce(unittest.TestCase):
+    """Test single.json and single.js output format."""
+
+    def setUp(self):
+        test_dir = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, test_dir)
+        self.addCleanup(os.chdir, os.getcwd())
+        os.chdir(test_dir)
+
+    @patch('gatherer.single.init_delivery_info', MagicMock())
+    @patch('gatherer.single.init_session', MagicMock())
+    @patch('gatherer.single.get_single_produce_data')
+    def test_outputs_are_multiline_and_keep_menu_order(self, mock_get_data):
+        mock_get_data.return_value = [
+            {'Fcode': 'B', 'Name': '蛋撻', 'Upa_Group': 49, 'Nutrition': ''},
+            {'Fcode': 'A', 'Name': '炸雞', 'Upa_Group': 69, 'Nutrition': ''},
+        ]
+
+        query_single_produce()
+
+        json_text = Path('single.json').read_text(encoding='utf-8')
+        js_text = Path('single.js').read_text(encoding='utf-8')
+        self.assertEqual(js_text, f'window.SINGLE_DICT={json_text}')
+        self.assertTrue(json_text.startswith('{\n  "蛋撻": {\n'))
+        self.assertTrue(json_text.endswith('}\n'))
+        self.assertEqual(list(json.loads(json_text)), ['蛋撻', '炸雞'])
 
 
 if __name__ == '__main__':

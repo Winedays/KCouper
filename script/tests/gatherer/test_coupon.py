@@ -1,10 +1,12 @@
 """Integration tests for gatherer and notification queue."""
 
+import json
 import os
 import shutil
 import tempfile
 import unittest
-from unittest.mock import MagicMock
+from pathlib import Path
+from unittest.mock import MagicMock, patch
 
 os.environ['COUPON_RANGES'] = '1-2'
 os.environ['SHOP_CODE'] = 'TEST'
@@ -344,6 +346,88 @@ class TestConvertCouponData(unittest.TestCase):
         result = gatherer_coupon.convert_coupon_data(data, 16070, [2], [2])
         self.assertEqual(result['order_types'], [2])
         self.assertEqual(result['meal_periods'], [2])
+
+
+class TestWriteCouponOutputs(unittest.TestCase):
+    """Test coupon.json and coupon.js output format and ordering."""
+
+    def setUp(self):
+        test_dir = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, test_dir)
+        self.addCleanup(os.chdir, os.getcwd())
+        os.chdir(test_dir)
+
+    @staticmethod
+    def _build_coupon(coupon_code: int, price: int) -> dict:
+        return {
+            'name': f'券{coupon_code}',
+            'coupon_code': coupon_code,
+            'price': price,
+            'end_date': '9999-12-31',
+        }
+
+    def test_outputs_are_multiline_and_consistent(self):
+        for coupon_by_code in ({}, {24691: self._build_coupon(24691, 100)}):
+            with self.subTest(count=len(coupon_by_code)):
+                gatherer_coupon.write_coupon_outputs(coupon_by_code, '2026-12-16 02:00:00')
+
+                json_text = Path('coupon.json').read_text(encoding='utf-8')
+                js_text = Path('coupon.js').read_text(encoding='utf-8')
+                self.assertEqual(js_text, f'window.COUPON_DICT={json_text}')
+                self.assertTrue(json_text.startswith('{\n  "coupon_by_code": {'))
+                self.assertTrue(json_text.endswith('}\n'))
+                parsed = json.loads(json_text)
+                self.assertEqual(parsed['count'], len(coupon_by_code))
+                self.assertEqual(parsed['last_update'], '2026-12-16 02:00:00')
+
+    def test_outputs_are_sorted_with_mixed_key_types(self):
+        coupon_by_code = {
+            '30000': self._build_coupon(30000, 200),
+            '20000': self._build_coupon(20000, 200),
+            25000: self._build_coupon(25000, 200),
+            26000: self._build_coupon(26000, 100),
+        }
+
+        coupon_list = gatherer_coupon.write_coupon_outputs(coupon_by_code, '')
+
+        parsed = json.loads(Path('coupon.json').read_text(encoding='utf-8'))
+        self.assertEqual(list(parsed['coupon_by_code']), ['20000', '25000', '26000', '30000'])
+        self.assertEqual(
+            [coupon['coupon_code'] for coupon in parsed['coupon_list']],
+            [26000, 20000, 25000, 30000],
+        )
+        self.assertEqual(coupon_list, parsed['coupon_list'])
+        self.assertEqual(
+            list(parsed['coupon_by_code']['20000']),
+            ['name', 'coupon_code', 'price', 'end_date'],
+        )
+
+    @patch.object(gatherer_coupon, 'enqueue_new_coupons', return_value=0)
+    @patch.object(gatherer_coupon, 'convert_coupon_data')
+    @patch.object(gatherer_coupon, 'get_coupon_data', return_value=({'raw': 1}, [2], [2]))
+    @patch.object(gatherer_coupon, 'COUPON_RANGES', [['24691', '24693']])
+    @patch.object(gatherer_coupon, 'init_delivery_info', MagicMock())
+    @patch.object(gatherer_coupon, 'init_session', MagicMock())
+    @patch.object(gatherer_coupon.time, 'sleep', MagicMock())
+    def test_quick_mode_reads_back_multiline_coupon_js(
+        self, mock_get_coupon_data, mock_convert, mock_enqueue
+    ):
+        existing = self._build_coupon(24692, 100)
+        gatherer_coupon.write_coupon_outputs({24692: existing}, '')
+        os.mkdir('public')
+        shutil.move('coupon.js', 'public/coupon.js')
+        new_coupon = self._build_coupon(24691, 100)
+        mock_convert.return_value = new_coupon
+
+        gatherer_coupon.query_coupon(quick=True)
+
+        self.assertEqual([call.args[1] for call in mock_get_coupon_data.call_args_list], [24691])
+        parsed = json.loads(Path('coupon.json').read_text(encoding='utf-8'))
+        self.assertEqual(
+            list(parsed['coupon_by_code'].items()),
+            [('24691', new_coupon), ('24692', existing)],
+        )
+        mock_enqueue.assert_called_once_with([new_coupon, existing])
 
 
 if __name__ == '__main__':

@@ -230,6 +230,31 @@ def get_coupon_data(session: requests.Session, coupon_code: str):
     return food_data, sorted(valid_periods), order_types
 
 
+def write_coupon_outputs(coupon_by_code: dict, last_update: str) -> list[dict]:
+    """Write sorted, multi-line coupon.json and coupon.js, and return the sorted coupon list."""
+    # Quick mode mixes str keys (loaded from coupon.js) with int keys (newly scraped)
+    sorted_coupon_by_code = dict(sorted(coupon_by_code.items(), key=lambda x: int(x[0])))
+    coupon_list = sorted(
+        sorted_coupon_by_code.values(),
+        key=lambda x: (x['price'], x['coupon_code']),
+    )
+    coupon_dict = {
+        'coupon_by_code': sorted_coupon_by_code,
+        'coupon_list': coupon_list,
+        'count': len(coupon_list),
+        'last_update': last_update,
+    }
+    j_str = json.dumps(coupon_dict, ensure_ascii=False, indent=2)
+
+    with open('coupon.json', 'w', encoding='utf-8') as fp:
+        fp.write(f'{j_str}\n')
+
+    with open('coupon.js', 'w', encoding='utf-8') as fp:
+        fp.write(f'window.COUPON_DICT={j_str}\n')
+
+    return coupon_list
+
+
 def query_coupon(quick=False):
     session = init_session()
     init_delivery_info(session)
@@ -279,21 +304,11 @@ def query_coupon(quick=False):
             time.sleep(0.3)
         time.sleep(30)
 
-    coupon_list = sorted(coupon_by_code.values(), key=lambda x: x["price"])
     utc_plus_eight_time = datetime.now(timezone.utc) + timedelta(hours=8)
-    coupon_dict = {
-        'coupon_by_code': coupon_by_code,
-        'coupon_list': coupon_list,
-        'count': len(coupon_list),
-        'last_update': utc_plus_eight_time.strftime('%Y-%m-%d %H:%M:%S')
-    }
-
-    with open('coupon.json', 'w', encoding='utf-8') as fp:
-        json.dump(coupon_dict, fp, ensure_ascii=False)
-
-    with open('coupon.js', 'w', encoding='utf-8') as fp:
-        j_str = json.dumps(coupon_dict, ensure_ascii=False)
-        fp.write(f'window.COUPON_DICT={j_str}')
+    coupon_list = write_coupon_outputs(
+        coupon_by_code,
+        utc_plus_eight_time.strftime('%Y-%m-%d %H:%M:%S'),
+    )
 
     added = enqueue_new_coupons(coupon_list)
     LOG.info('Enqueued %d new coupon(s) for notification.', added)

@@ -97,9 +97,10 @@ def query_single_produce():
     # if food_data:
     #     print(json.dumps(food_data, ensure_ascii=False, indent=2))
 
+    j_str = json.dumps(food_data, ensure_ascii=False, indent=2)
+
     with open('single.json', 'w', encoding='utf-8') as fp:
-        json.dump(food_data, fp, ensure_ascii=False)
+        fp.write(f'{j_str}\n')
 
     with open('single.js', 'w', encoding='utf-8') as fp:
-        j_str = json.dumps(food_data, ensure_ascii=False)
-        fp.write(f'window.SINGLE_DICT={j_str}')
+        fp.write(f'window.SINGLE_DICT={j_str}\n')
