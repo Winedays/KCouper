@@ -157,6 +157,25 @@ class TestNotifierThreads(unittest.TestCase):
         mock_save_n.assert_called_once_with({24693})
         mock_save_q.assert_called_once_with([{'coupon_code': 24694, 'name': 'Coupon 2', 'price': 200}])
 
+    @patch('notifier.threads.save_pending_queue')
+    @patch('notifier.threads.save_notified_codes')
+    @patch('notifier.threads.load_notified_codes', return_value=set())
+    @patch('notifier.threads.load_pending_queue')
+    def test_process_pending_queue_dry_run_keeps_state(
+        self, mock_load_q, _mock_load_n, mock_save_n, mock_save_q
+    ):
+        mock_load_q.return_value = [
+            {'coupon_code': 24693, 'name': 'Coupon 1', 'price': 100},
+            {'coupon_code': 24694, 'name': 'Coupon 2', 'price': 200},
+        ]
+
+        result = process_pending_queue(dry_run=True)
+        self.assertEqual(result['success_count'], 2)
+        self.assertEqual(result['remaining_count'], 2)
+
+        mock_save_n.assert_not_called()
+        mock_save_q.assert_not_called()
+
 
 if __name__ == '__main__':
     unittest.main()

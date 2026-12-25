@@ -124,8 +124,11 @@ def process_pending_queue(dry_run: bool = False) -> dict:
                 LOG.info('Waiting %.1f seconds before next post...', POST_INTERVAL)
                 time.sleep(POST_INTERVAL)
 
-        save_notified_codes(notified_codes)
-        save_pending_queue(remaining_queue)
+        if dry_run:
+            remaining_queue = queue
+        else:
+            save_notified_codes(notified_codes)
+            save_pending_queue(remaining_queue)
 
         LOG.info(
             'Queue processing finished: %d succeeded, %d failed, %d remaining in queue.',
