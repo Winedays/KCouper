@@ -2,6 +2,7 @@
 
 import os
 import time
+from datetime import datetime, timedelta, timezone
 from typing import NoReturn, Optional
 
 import requests
@@ -120,13 +121,25 @@ def process_pending_queue(dry_run: bool = False) -> dict:
         LOG.info('Found %d pending coupon(s) in queue.', len(queue))
         notified_codes = load_notified_codes()
 
+        today = datetime.now(timezone(timedelta(hours=8))).strftime('%Y-%m-%d')
+        active_queue = []
+        for coupon in queue:
+            end_date = coupon.get('end_date')
+            if end_date and end_date < today:
+                code = int(coupon.get('coupon_code', 0))
+                LOG.info('Skipping expired coupon %s (end_date=%s)', code, end_date)
+                if code:
+                    notified_codes.add(code)
+            else:
+                active_queue.append(coupon)
+
         remaining_queue = []
         success_count = 0
         failed_count = 0
         fatal_error = None
 
         session = requests.Session()
-        for index, coupon in enumerate(queue):
+        for index, coupon in enumerate(active_queue):
             code = int(coupon.get('coupon_code', 0))
             try:
                 success = publish_coupon_to_threads(
@@ -136,7 +149,7 @@ def process_pending_queue(dry_run: bool = False) -> dict:
                 LOG.error('Aborting queue at coupon %s: %s', code, str(exc))
                 fatal_error = exc
                 failed_count += 1
-                remaining_queue.extend(queue[index:])
+                remaining_queue.extend(active_queue[index:])
                 break
             if success:
                 success_count += 1
@@ -146,7 +159,7 @@ def process_pending_queue(dry_run: bool = False) -> dict:
                 failed_count += 1
                 remaining_queue.append(coupon)
 
-            if index < len(queue) - 1 and not dry_run:
+            if index < len(active_queue) - 1 and not dry_run:
                 LOG.info('Waiting %.1f seconds before next post...', POST_INTERVAL)
                 time.sleep(POST_INTERVAL)
 

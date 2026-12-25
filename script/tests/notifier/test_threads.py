@@ -1,6 +1,7 @@
 """Unit tests for Threads notification publisher module."""
 
 import unittest
+from datetime import datetime, timezone
 from unittest.mock import MagicMock, patch
 
 from notifier.threads import (
@@ -232,6 +233,69 @@ class TestNotifierThreads(unittest.TestCase):
         self.assertEqual(mock_sleep.call_count, 2)
         mock_save_n.assert_called_once_with({1})
         mock_save_q.assert_called_once_with(queue[1:])
+
+
+class TestProcessPendingQueueExpired(unittest.TestCase):
+    """Test suite for skipping expired coupons."""
+
+    # 2026-12-26 00:30 in Taiwan, still 2026-12-25 in UTC
+    NOW = datetime(2026, 12, 25, 16, 30, tzinfo=timezone.utc)
+    EXPIRED = {'coupon_code': 1, 'end_date': '2026-12-25'}
+    ENDS_TODAY = {'coupon_code': 2, 'end_date': '2026-12-26'}
+    NO_END_DATE = {'coupon_code': 3}
+
+    def setUp(self):
+        def start(name, **kwargs):
+            patcher = patch(f'notifier.threads.{name}', **kwargs)
+            self.addCleanup(patcher.stop)
+            return patcher.start()
+
+        start('datetime').now.side_effect = self.NOW.astimezone
+        start('load_notified_codes', return_value={9})
+        self.load_queue = start('load_pending_queue')
+        self.save_notified = start('save_notified_codes')
+        self.save_queue = start('save_pending_queue')
+        self.publish = start('publish_coupon_to_threads', return_value=True)
+        self.sleep = start('time.sleep')
+
+    def test_expired_coupon_is_dropped_and_recorded(self):
+        self.load_queue.return_value = [self.ENDS_TODAY, self.NO_END_DATE, self.EXPIRED]
+        result = process_pending_queue()
+
+        published = [call.args[0] for call in self.publish.call_args_list]
+        self.assertEqual(published, [self.ENDS_TODAY, self.NO_END_DATE])
+        self.assertEqual(self.sleep.call_count, 1)
+        self.save_notified.assert_called_once_with({1, 2, 3, 9})
+        self.save_queue.assert_called_once_with([])
+        self.assertEqual(result['total'], 3)
+        self.assertEqual(result['success_count'], 2)
+        self.assertEqual(result['failed_count'], 0)
+
+    def test_all_expired_clears_queue_without_publishing(self):
+        self.load_queue.return_value = [self.EXPIRED]
+        process_pending_queue()
+
+        self.publish.assert_not_called()
+        self.save_notified.assert_called_once_with({1, 9})
+        self.save_queue.assert_called_once_with([])
+
+    def test_fatal_error_still_records_expired_coupon(self):
+        self.load_queue.return_value = [self.EXPIRED, self.ENDS_TODAY, self.NO_END_DATE]
+        self.publish.side_effect = ThreadsFatalError('expired token')
+        with self.assertRaises(ThreadsFatalError):
+            process_pending_queue()
+
+        self.save_notified.assert_called_once_with({1, 9})
+        self.save_queue.assert_called_once_with([self.ENDS_TODAY, self.NO_END_DATE])
+
+    def test_dry_run_skips_expired_coupon_without_saving(self):
+        self.load_queue.return_value = [self.EXPIRED, self.ENDS_TODAY]
+        result = process_pending_queue(dry_run=True)
+
+        self.assertEqual(self.publish.call_count, 1)
+        self.assertEqual(result['remaining_count'], 2)
+        self.save_notified.assert_not_called()
+        self.save_queue.assert_not_called()
 
 
 if __name__ == '__main__':
