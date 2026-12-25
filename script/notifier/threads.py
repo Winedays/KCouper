@@ -2,7 +2,7 @@
 
 import os
 import time
-from typing import Optional
+from typing import NoReturn, Optional
 
 import requests
 
@@ -20,6 +20,25 @@ THREADS_API_BASE = 'https://graph.threads.net/v1.0'
 THREADS_USER_ID = os.getenv('THREADS_USER_ID')
 THREADS_ACCESS_TOKEN = os.getenv('THREADS_ACCESS_TOKEN')
 POST_INTERVAL = 5.0
+# Token (102, 190), permission (3, 10, 200-299), throttling or block (4, 17, 341, 368, 613)
+FATAL_ERROR_CODES = frozenset({3, 4, 10, 17, 102, 190, 341, 368, 613, *range(200, 300)})
+
+
+class ThreadsFatalError(RuntimeError):
+    """Error that would fail for every coupon in the queue."""
+
+
+def _raise_api_error(resp: requests.Response, action: str) -> NoReturn:
+    """Log a failed API response and raise the matching error type."""
+    msg = f'Failed to {action} Threads container: status={resp.status_code}, body={resp.text}'
+    LOG.error(msg)
+    try:
+        is_fatal = resp.json()['error']['code'] in FATAL_ERROR_CODES
+    except (ValueError, KeyError, TypeError):
+        is_fatal = False
+    if is_fatal:
+        raise ThreadsFatalError(msg)
+    raise RuntimeError(msg)
 
 
 def create_threads_container(session: requests.Session, text: str) -> str:
@@ -33,9 +52,7 @@ def create_threads_container(session: requests.Session, text: str) -> str:
     }
     resp = session.post(url, data=payload, timeout=30)
     if resp.status_code != 200:
-        msg = f'Failed to create Threads container: status={resp.status_code}, body={resp.text}'
-        LOG.error(msg)
-        raise RuntimeError(msg)
+        _raise_api_error(resp, 'create')
     data = resp.json()
     return data['id']
 
@@ -49,9 +66,7 @@ def publish_threads_container(session: requests.Session, creation_id: str) -> st
     }
     resp = session.post(url, data=payload, timeout=30)
     if resp.status_code != 200:
-        msg = f'Failed to publish Threads container: status={resp.status_code}, body={resp.text}'
-        LOG.error(msg)
-        raise RuntimeError(msg)
+        _raise_api_error(resp, 'publish')
     data = resp.json()
     return data['id']
 
@@ -76,8 +91,9 @@ def publish_coupon_to_threads(
         return True
 
     if not THREADS_USER_ID or not THREADS_ACCESS_TOKEN:
-        LOG.error('THREADS_USER_ID or THREADS_ACCESS_TOKEN is missing.')
-        return False
+        msg = 'THREADS_USER_ID or THREADS_ACCESS_TOKEN is missing.'
+        LOG.error(msg)
+        raise ThreadsFatalError(msg)
 
     http_session = session or requests.Session()
     try:
@@ -86,6 +102,8 @@ def publish_coupon_to_threads(
         post_id = publish_threads_container(http_session, creation_id)
         LOG.info('Published post %s for coupon %s', post_id, code)
         return True
+    except ThreadsFatalError:
+        raise
     except Exception as exc:
         LOG.error('Error publishing coupon %s to Threads: %s', code, str(exc))
         return False
@@ -105,13 +123,21 @@ def process_pending_queue(dry_run: bool = False) -> dict:
         remaining_queue = []
         success_count = 0
         failed_count = 0
+        fatal_error = None
 
         session = requests.Session()
         for index, coupon in enumerate(queue):
             code = int(coupon.get('coupon_code', 0))
-            success = publish_coupon_to_threads(
-                coupon, dry_run=dry_run, session=session
-            )
+            try:
+                success = publish_coupon_to_threads(
+                    coupon, dry_run=dry_run, session=session
+                )
+            except ThreadsFatalError as exc:
+                LOG.error('Aborting queue at coupon %s: %s', code, str(exc))
+                fatal_error = exc
+                failed_count += 1
+                remaining_queue.extend(queue[index:])
+                break
             if success:
                 success_count += 1
                 if code:
@@ -136,12 +162,16 @@ def process_pending_queue(dry_run: bool = False) -> dict:
             failed_count,
             len(remaining_queue),
         )
+        if fatal_error:
+            raise fatal_error
         return {
             'total': len(queue),
             'success_count': success_count,
             'failed_count': failed_count,
             'remaining_count': len(remaining_queue),
         }
+    except ThreadsFatalError:
+        raise
     except Exception as exc:
         LOG.error('Unexpected error in process_pending_queue: %s', str(exc))
         return {'total': 0, 'success_count': 0, 'failed_count': 1, 'remaining_count': 0}

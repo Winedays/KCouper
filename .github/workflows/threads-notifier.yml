@@ -44,6 +44,7 @@ jobs:
 
     - name: Commit and push notification state changes
       uses: EndBug/add-and-commit@v9
+      if: ${{ always() }}
       with:
         add: 'data/notified_coupons.json data/pending_threads_queue.json'
         message: 'chore: update Threads notification state'

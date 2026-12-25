@@ -4,6 +4,7 @@ import unittest
 from unittest.mock import MagicMock, patch
 
 from notifier.threads import (
+    ThreadsFatalError,
     create_threads_container,
     process_pending_queue,
     publish_coupon_to_threads,
@@ -85,8 +86,43 @@ class TestNotifierThreads(unittest.TestCase):
     @patch('notifier.threads.THREADS_ACCESS_TOKEN', None)
     def test_publish_coupon_missing_credentials(self):
         coupon = {'coupon_code': 24693, 'name': 'Test', 'price': 100}
-        success = publish_coupon_to_threads(coupon)
-        self.assertFalse(success)
+        with self.assertRaises(ThreadsFatalError):
+            publish_coupon_to_threads(coupon)
+
+    def test_api_error_classification(self):
+        cases = [
+            (code, True) for code in (3, 4, 10, 17, 102, 190, 200, 299, 341, 368, 613)
+        ] + [(code, False) for code in (1, 2, 199, 300, 506, 1609005)]
+        for call in (create_threads_container, publish_threads_container):
+            for code, is_fatal in cases:
+                with self.subTest(call=call.__name__, code=code):
+                    session = MagicMock()
+                    session.post.return_value.status_code = 400
+                    session.post.return_value.text = 'error body'
+                    session.post.return_value.json.return_value = {'error': {'code': code}}
+                    with self.assertLogs('kcouper', level='ERROR') as logs:
+                        with self.assertRaises(RuntimeError) as ctx:
+                            call(session, 'value')
+                    self.assertIn('status=400, body=error body', logs.output[0])
+                    self.assertEqual(isinstance(ctx.exception, ThreadsFatalError), is_fatal)
+
+    def test_api_error_unparseable_body_is_not_fatal(self):
+        session = MagicMock()
+        resp = session.post.return_value
+        resp.status_code = 502
+        for body in ({}, [], {'error': None}, {'error': 'text'}, ValueError('not json')):
+            with self.subTest(body=body):
+                resp.json.side_effect = [body]
+                with self.assertRaises(RuntimeError) as ctx:
+                    create_threads_container(session, 'value')
+                self.assertNotIsInstance(ctx.exception, ThreadsFatalError)
+
+    @patch('notifier.threads.THREADS_USER_ID', 'user_1')
+    @patch('notifier.threads.THREADS_ACCESS_TOKEN', 'token_1')
+    @patch('notifier.threads.create_threads_container', side_effect=ThreadsFatalError('expired'))
+    def test_publish_coupon_propagates_fatal_error(self, _mock_create):
+        with self.assertRaises(ThreadsFatalError):
+            publish_coupon_to_threads({'coupon_code': 24693, 'name': 'Test', 'price': 100})
 
     @patch('notifier.threads.THREADS_USER_ID', 'user_1')
     @patch('notifier.threads.THREADS_ACCESS_TOKEN', 'token_1')
@@ -175,6 +211,27 @@ class TestNotifierThreads(unittest.TestCase):
 
         mock_save_n.assert_not_called()
         mock_save_q.assert_not_called()
+
+    @patch('notifier.threads.time.sleep')
+    @patch('notifier.threads.save_pending_queue')
+    @patch('notifier.threads.save_notified_codes')
+    @patch('notifier.threads.load_notified_codes', return_value=set())
+    @patch('notifier.threads.load_pending_queue')
+    @patch('notifier.threads.publish_coupon_to_threads')
+    def test_process_pending_queue_fatal_error_saves_state_and_raises(
+        self, mock_publish, mock_load_q, _mock_load_n, mock_save_n, mock_save_q, mock_sleep
+    ):
+        queue = [{'coupon_code': code} for code in (1, 2, 3, 4)]
+        mock_load_q.return_value = queue
+        mock_publish.side_effect = [True, False, ThreadsFatalError('expired')]
+
+        with self.assertRaises(ThreadsFatalError):
+            process_pending_queue()
+
+        self.assertEqual(mock_publish.call_count, 3)
+        self.assertEqual(mock_sleep.call_count, 2)
+        mock_save_n.assert_called_once_with({1})
+        mock_save_q.assert_called_once_with(queue[1:])
 
 
 if __name__ == '__main__':
