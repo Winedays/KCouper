@@ -154532,5 +154532,5 @@ window.COUPON_DICT={
     }
   ],
   "count": 827,
-  "last_update": "2026-12-27 04:40:11"
+  "last_update": "2026-12-28 05:20:17"
 }
