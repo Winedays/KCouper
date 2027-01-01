@@ -456,12 +456,6 @@ window.COUPON_DICT={
       "price": 160,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "2入原味蛋撻",
           "count": 1,
           "addition_price": 0,
@@ -1555,12 +1549,6 @@ window.COUPON_DICT={
       "coupon_code": 16160,
       "price": 161,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "2入原味蛋撻",
           "count": 1,
@@ -5861,12 +5849,6 @@ window.COUPON_DICT={
       "price": 159,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "咔啦脆雞(辣)",
           "count": 1,
           "addition_price": 0,
@@ -5972,12 +5954,6 @@ window.COUPON_DICT={
       "price": 110,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "無糖綠茶(小)",
           "count": 1,
           "addition_price": 0,
@@ -6068,12 +6044,6 @@ window.COUPON_DICT={
       "price": 262,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "原味蛋撻",
           "count": 6,
           "addition_price": 0,
@@ -6099,12 +6069,6 @@ window.COUPON_DICT={
       "price": 141,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "2入原味蛋撻",
           "count": 1,
           "addition_price": 0,
@@ -6129,12 +6093,6 @@ window.COUPON_DICT={
       "coupon_code": 16302,
       "price": 122,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "原味蛋撻",
           "count": 1,
@@ -6176,12 +6134,6 @@ window.COUPON_DICT={
           ]
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "2入原味蛋撻",
           "count": 1,
           "addition_price": 0,
@@ -6206,12 +6158,6 @@ window.COUPON_DICT={
       "coupon_code": 16304,
       "price": 189,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "原味脆雞堡(小)",
           "count": 1,
@@ -6243,12 +6189,6 @@ window.COUPON_DICT={
       "coupon_code": 16305,
       "price": 438,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "爆脆無骨雞腿霸(不辣)",
           "count": 5,
@@ -6346,12 +6286,6 @@ window.COUPON_DICT={
       "price": 343,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "原味蛋撻",
           "count": 6,
           "addition_price": 0,
@@ -6376,12 +6310,6 @@ window.COUPON_DICT={
       "coupon_code": 16307,
       "price": 427,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 3,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "原味蛋撻",
           "count": 6,
@@ -7014,12 +6942,6 @@ window.COUPON_DICT={
       "coupon_code": 16320,
       "price": 428,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "黃金超蝦塊",
           "count": 1,
@@ -7937,12 +7859,6 @@ window.COUPON_DICT={
       "price": 188,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "咔啦雞腿堡(辣)",
           "count": 1,
           "addition_price": 0,
@@ -8038,12 +7954,6 @@ window.COUPON_DICT={
       "coupon_code": 16342,
       "price": 159,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "1顆原味蛋撻 +1份香酥脆薯(小)",
           "count": 1,
@@ -8317,12 +8227,6 @@ window.COUPON_DICT={
       "coupon_code": 16357,
       "price": 149,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "薯餅",
           "count": 2,
@@ -9449,12 +9353,6 @@ window.COUPON_DICT={
       "price": 159,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "咔啦脆雞(辣)",
           "count": 1,
           "addition_price": 0,
@@ -9857,12 +9755,6 @@ window.COUPON_DICT={
       "coupon_code": 16387,
       "price": 159,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "咔啦脆雞(辣)",
           "count": 1,
@@ -10411,12 +10303,6 @@ window.COUPON_DICT={
               "addition_price": 7
             }
           ]
-        },
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
         },
         {
           "name": "無糖綠茶(小)",
@@ -12586,12 +12472,6 @@ window.COUPON_DICT={
           ]
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "上校雞塊8塊",
           "count": 1,
           "addition_price": 0,
@@ -13187,12 +13067,6 @@ window.COUPON_DICT={
               "addition_price": 7
             }
           ]
-        },
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
         },
         {
           "name": "4塊上校雞塊+1顆原味蛋撻+10顆雙色轉轉QQ球",
@@ -14778,12 +14652,6 @@ window.COUPON_DICT={
       "price": 159,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "原味脆雞堡(小)",
           "count": 1,
           "addition_price": 0,
@@ -14879,12 +14747,6 @@ window.COUPON_DICT={
       "coupon_code": 16458,
       "price": 165,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "4塊上校雞塊+1顆原味蛋撻",
           "count": 1,
@@ -14982,12 +14844,6 @@ window.COUPON_DICT={
       "price": 169,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "上校雞塊8塊",
           "count": 1,
           "addition_price": 0,
@@ -15083,12 +14939,6 @@ window.COUPON_DICT={
       "coupon_code": 16460,
       "price": 165,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "黃金超蝦塊",
           "count": 1,
@@ -15186,12 +15036,6 @@ window.COUPON_DICT={
       "price": 145,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "鱈魚圈圈",
           "count": 1,
           "addition_price": 0,
@@ -15264,12 +15108,6 @@ window.COUPON_DICT={
       "price": 145,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "雙色轉轉QQ球",
           "count": 1,
           "addition_price": 0,
@@ -15341,12 +15179,6 @@ window.COUPON_DICT={
       "coupon_code": 16463,
       "price": 159,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "咔啦脆雞(辣)",
           "count": 1,
@@ -15452,12 +15284,6 @@ window.COUPON_DICT={
       "coupon_code": 16464,
       "price": 189,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "咔啦脆雞(辣)",
           "count": 1,
@@ -15817,12 +15643,6 @@ window.COUPON_DICT={
       "coupon_code": 16467,
       "price": 159,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "咔啦脆雞(辣)",
           "count": 1,
@@ -16514,12 +16334,6 @@ window.COUPON_DICT={
       "coupon_code": 16474,
       "price": 131,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "原味蛋撻",
           "count": 1,
@@ -21470,12 +21284,6 @@ window.COUPON_DICT={
       "price": 160,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "2入原味蛋撻",
           "count": 1,
           "addition_price": 0,
@@ -21778,12 +21586,6 @@ window.COUPON_DICT={
       "coupon_code": 16559,
       "price": 133,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "原味蛋撻",
           "count": 1,
@@ -24559,12 +24361,6 @@ window.COUPON_DICT={
       "price": 162,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "4塊上校雞塊+1顆原味蛋撻",
           "count": 1,
           "addition_price": 0,
@@ -24778,12 +24574,6 @@ window.COUPON_DICT={
           ]
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "無糖綠茶(小)",
           "count": 1,
           "addition_price": 0,
@@ -24873,12 +24663,6 @@ window.COUPON_DICT={
       "coupon_code": 16609,
       "price": 131,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "原味蛋撻",
           "count": 1,
@@ -25849,12 +25633,6 @@ window.COUPON_DICT={
       "price": 368,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "原味蛋撻",
           "count": 6,
           "addition_price": 0,
@@ -26008,12 +25786,6 @@ window.COUPON_DICT={
       "price": 368,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "原味蛋撻",
           "count": 6,
           "addition_price": 0,
@@ -26049,12 +25821,6 @@ window.COUPON_DICT={
       "coupon_code": 16622,
       "price": 156,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "咔啦脆雞(辣)",
           "count": 1,
@@ -27061,12 +26827,6 @@ window.COUPON_DICT={
       "price": 159,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "咔啦脆雞(辣)",
           "count": 1,
           "addition_price": 0,
@@ -27866,12 +27626,6 @@ window.COUPON_DICT={
       "price": 109,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "無糖綠茶(中)",
           "count": 1,
           "addition_price": 0,
@@ -28411,12 +28165,6 @@ window.COUPON_DICT={
       "coupon_code": 16661,
       "price": 159,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "咔啦脆雞(辣)",
           "count": 1,
@@ -29876,12 +29624,6 @@ window.COUPON_DICT={
       "coupon_code": 16689,
       "price": 159,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "咔啦脆雞(辣)",
           "count": 1,
@@ -33401,12 +33143,6 @@ window.COUPON_DICT={
       "price": 159,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "咔啦脆雞(辣)",
           "count": 1,
           "addition_price": 0,
@@ -33511,12 +33247,6 @@ window.COUPON_DICT={
       "coupon_code": 16767,
       "price": 252,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "2入原味蛋撻",
           "count": 1,
@@ -35966,12 +35696,6 @@ window.COUPON_DICT={
       "coupon_code": 16798,
       "price": 225,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "青花椒醬脆雞飯",
           "count": 1,
@@ -48585,12 +48309,6 @@ window.COUPON_DICT={
           ]
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "原味蛋撻",
           "count": 6,
           "addition_price": 0,
@@ -48700,12 +48418,6 @@ window.COUPON_DICT={
               "addition_price": 7
             }
           ]
-        },
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
         },
         {
           "name": "香酥脆薯(大)",
@@ -49052,12 +48764,6 @@ window.COUPON_DICT={
       "price": 162,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "雞汁風味飯(加量不加價)",
           "count": 1,
           "addition_price": 0,
@@ -49159,12 +48865,6 @@ window.COUPON_DICT={
       "coupon_code": 16964,
       "price": 135,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "雞汁風味飯(加量不加價)",
           "count": 1,
@@ -49879,12 +49579,6 @@ window.COUPON_DICT={
       "price": 188,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "咔啦脆雞(辣)",
           "count": 1,
           "addition_price": 0,
@@ -49995,12 +49689,6 @@ window.COUPON_DICT={
       "coupon_code": 16972,
       "price": 205,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "咔啦脆雞(辣)",
           "count": 1,
@@ -50383,12 +50071,6 @@ window.COUPON_DICT={
           ]
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "上校雞塊8塊",
           "count": 1,
           "addition_price": 0,
@@ -50545,12 +50227,6 @@ window.COUPON_DICT={
       "price": 159,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "咔啦脆雞(辣)",
           "count": 1,
           "addition_price": 0,
@@ -50669,12 +50345,6 @@ window.COUPON_DICT={
               "addition_price": 7
             }
           ]
-        },
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
         },
         {
           "name": "雞汁風味飯(加量不加價)",
@@ -50895,12 +50565,6 @@ window.COUPON_DICT={
       "coupon_code": 16980,
       "price": 135,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "雞汁風味飯(加量不加價)",
           "count": 1,
@@ -51231,12 +50895,6 @@ window.COUPON_DICT={
       "coupon_code": 16983,
       "price": 162,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "雞汁風味飯(加量不加價)",
           "count": 1,
@@ -52140,12 +51798,6 @@ window.COUPON_DICT={
               "addition_price": 7
             }
           ]
-        },
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
         },
         {
           "name": "4雞塊+原蛋+小薯",
@@ -53823,12 +53475,6 @@ window.COUPON_DICT={
       "coupon_code": 26496,
       "price": 155,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "爆脆無骨雞腿霸(不辣)",
           "count": 1,
@@ -56427,12 +56073,6 @@ window.COUPON_DICT={
       "price": 169,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "上校雞塊8塊",
           "count": 1,
           "addition_price": 0,
@@ -56661,12 +56301,6 @@ window.COUPON_DICT={
           ]
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "上校雞塊4塊",
           "count": 1,
           "addition_price": 0,
@@ -56892,12 +56526,6 @@ window.COUPON_DICT={
           ]
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "上校雞塊4塊",
           "count": 1,
           "addition_price": 0,
@@ -56993,12 +56621,6 @@ window.COUPON_DICT={
       "coupon_code": 27322,
       "price": 368,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "原味蛋撻",
           "count": 6,
@@ -57323,12 +56945,6 @@ window.COUPON_DICT={
       "coupon_code": 27326,
       "price": 368,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "原味蛋撻",
           "count": 6,
@@ -57814,12 +57430,6 @@ window.COUPON_DICT={
       "price": 139,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "2入原味蛋撻",
           "count": 1,
           "addition_price": 0,
@@ -58018,12 +57628,6 @@ window.COUPON_DICT={
       "price": 366,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "原味蛋撻",
           "count": 6,
           "addition_price": 0,
@@ -58183,12 +57787,6 @@ window.COUPON_DICT={
       "price": 368,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "原味蛋撻",
           "count": 6,
           "addition_price": 0,
@@ -58238,12 +57836,6 @@ window.COUPON_DICT={
               "addition_price": 7
             }
           ]
-        },
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
         },
         {
           "name": "無糖綠茶(小)",
@@ -58678,12 +58270,6 @@ window.COUPON_DICT={
           ]
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "4塊上校雞塊+1顆原味蛋撻+10顆雙色轉轉QQ球",
           "count": 1,
           "addition_price": 0,
@@ -58913,12 +58499,6 @@ window.COUPON_DICT={
       "coupon_code": 27343,
       "price": 159,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "咔啦脆雞(辣)",
           "count": 1,
@@ -60715,12 +60295,6 @@ window.COUPON_DICT={
           ]
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "4塊上校雞塊+1顆原味蛋撻+10顆雙色轉轉QQ球",
           "count": 1,
           "addition_price": 0,
@@ -60841,12 +60415,6 @@ window.COUPON_DICT={
               "addition_price": 7
             }
           ]
-        },
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
         },
         {
           "name": "2入原味蛋撻",
@@ -61114,12 +60682,6 @@ window.COUPON_DICT={
       "price": 282,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "原味蛋撻",
           "count": 6,
           "addition_price": 0,
@@ -61215,12 +60777,6 @@ window.COUPON_DICT={
       "coupon_code": 27371,
       "price": 299,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "咔啦脆雞(辣)",
           "count": 2,
@@ -61583,12 +61139,6 @@ window.COUPON_DICT={
       "price": 248,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "爆脆無骨雞腿霸(不辣)",
           "count": 2,
           "addition_price": 0,
@@ -61691,12 +61241,6 @@ window.COUPON_DICT={
       "price": 135,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "雞汁風味飯(加量不加價)",
           "count": 1,
           "addition_price": 0,
@@ -61792,12 +61336,6 @@ window.COUPON_DICT={
       "coupon_code": 27376,
       "price": 162,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "雞汁風味飯(加量不加價)",
           "count": 1,
@@ -61900,12 +61438,6 @@ window.COUPON_DICT={
       "coupon_code": 27377,
       "price": 131,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "原味蛋撻",
           "count": 1,
@@ -62016,12 +61548,6 @@ window.COUPON_DICT={
               "addition_price": 7
             }
           ]
-        },
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
         },
         {
           "name": "4塊上校雞塊+1顆原味蛋撻",
@@ -62135,12 +61661,6 @@ window.COUPON_DICT={
           ]
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "無糖綠茶(小)",
           "count": 1,
           "addition_price": 0,
@@ -62246,12 +61766,6 @@ window.COUPON_DICT={
           ]
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "2入原味蛋撻",
           "count": 2,
           "addition_price": 0,
@@ -62348,12 +61862,6 @@ window.COUPON_DICT={
       "price": 299,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "爆脆無骨雞腿霸(不辣)",
           "count": 2,
           "addition_price": 0,
@@ -62439,12 +61947,6 @@ window.COUPON_DICT={
       "items": [
         {
           "name": "青花椒香麻脆雞(辣)",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
-          "name": "義式香草紙包雞",
           "count": 1,
           "addition_price": 0,
           "flavors": []
@@ -62576,12 +62078,6 @@ window.COUPON_DICT={
           ]
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "2入原味蛋撻",
           "count": 1,
           "addition_price": 0,
@@ -62677,12 +62173,6 @@ window.COUPON_DICT={
       "coupon_code": 27384,
       "price": 263,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "上校雞塊8塊",
           "count": 1,
@@ -62807,12 +62297,6 @@ window.COUPON_DICT={
           ]
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "4塊上校雞塊+1顆原味蛋撻",
           "count": 1,
           "addition_price": 0,
@@ -62924,12 +62408,6 @@ window.COUPON_DICT={
           ]
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "薯餅",
           "count": 2,
           "addition_price": 0,
@@ -63032,12 +62510,6 @@ window.COUPON_DICT={
           "flavors": []
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "雞汁風味飯(加量不加價)",
           "count": 1,
           "addition_price": 0,
@@ -63133,12 +62605,6 @@ window.COUPON_DICT={
       "coupon_code": 27388,
       "price": 188,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "雞汁風味飯(加量不加價)",
           "count": 1,
@@ -63242,12 +62708,6 @@ window.COUPON_DICT={
       "price": 149,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "原味蛋撻",
           "count": 1,
           "addition_price": 0,
@@ -63295,12 +62755,6 @@ window.COUPON_DICT={
       "coupon_code": 27390,
       "price": 188,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "4雞塊+原蛋+小薯",
           "count": 1,
@@ -63397,12 +62851,6 @@ window.COUPON_DICT={
       "coupon_code": 27391,
       "price": 199,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "咔啦脆雞(辣)",
           "count": 1,
@@ -63783,12 +63231,6 @@ window.COUPON_DICT={
       "price": 131,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "原味蛋撻",
           "count": 1,
           "addition_price": 0,
@@ -63980,12 +63422,6 @@ window.COUPON_DICT={
       "coupon_code": 27396,
       "price": 129,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "薯餅",
           "count": 1,
@@ -64316,12 +63752,6 @@ window.COUPON_DICT={
       "coupon_code": 27400,
       "price": 568,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "爆脆無骨雞腿霸(不辣)",
           "count": 4,
@@ -64686,12 +64116,6 @@ window.COUPON_DICT={
       "price": 555,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "爆脆無骨雞腿霸(不辣)",
           "count": 4,
           "addition_price": 0,
@@ -64922,12 +64346,6 @@ window.COUPON_DICT={
               "addition_price": 7
             }
           ]
-        },
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
         },
         {
           "name": "薯餅",
@@ -65511,12 +64929,6 @@ window.COUPON_DICT={
           ]
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "薯餅",
           "count": 1,
           "addition_price": 0,
@@ -65658,12 +65070,6 @@ window.COUPON_DICT={
       "coupon_code": 27417,
       "price": 159,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "原味脆雞堡(小)",
           "count": 1,
@@ -66010,12 +65416,6 @@ window.COUPON_DICT={
       "price": 159,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "原味脆雞堡(小)",
           "count": 1,
           "addition_price": 0,
@@ -66247,12 +65647,6 @@ window.COUPON_DICT={
       "price": 109,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "無糖綠茶(小)",
           "count": 1,
           "addition_price": 0,
@@ -66342,12 +65736,6 @@ window.COUPON_DICT={
       "coupon_code": 27430,
       "price": 109,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "無糖綠茶(小)",
           "count": 1,
@@ -67895,12 +67283,6 @@ window.COUPON_DICT={
       "coupon_code": 27447,
       "price": 159,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "原味脆雞堡(小)",
           "count": 1,
@@ -77669,12 +77051,6 @@ window.COUPON_DICT={
       "price": 109,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "無糖綠茶(中)",
           "count": 1,
           "addition_price": 0,
@@ -78276,12 +77652,6 @@ window.COUPON_DICT={
       "price": 109,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "無糖綠茶(小)",
           "count": 1,
           "addition_price": 0,
@@ -78371,12 +77741,6 @@ window.COUPON_DICT={
       "coupon_code": 27430,
       "price": 109,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "無糖綠茶(小)",
           "count": 1,
@@ -79299,12 +78663,6 @@ window.COUPON_DICT={
       "coupon_code": 16299,
       "price": 110,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "無糖綠茶(小)",
           "count": 1,
@@ -82096,12 +81454,6 @@ window.COUPON_DICT={
       "price": 122,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "原味蛋撻",
           "count": 1,
           "addition_price": 0,
@@ -84376,12 +83728,6 @@ window.COUPON_DICT={
       "price": 129,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "薯餅",
           "count": 1,
           "addition_price": 0,
@@ -84687,12 +84033,6 @@ window.COUPON_DICT={
       "price": 131,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "原味蛋撻",
           "count": 1,
           "addition_price": 0,
@@ -84788,12 +84128,6 @@ window.COUPON_DICT={
       "coupon_code": 16609,
       "price": 131,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "原味蛋撻",
           "count": 1,
@@ -84891,12 +84225,6 @@ window.COUPON_DICT={
       "price": 131,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "原味蛋撻",
           "count": 1,
           "addition_price": 0,
@@ -84992,12 +84320,6 @@ window.COUPON_DICT={
       "coupon_code": 27394,
       "price": 131,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "原味蛋撻",
           "count": 1,
@@ -85446,12 +84768,6 @@ window.COUPON_DICT={
       "coupon_code": 16559,
       "price": 133,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "原味蛋撻",
           "count": 1,
@@ -86298,12 +85614,6 @@ window.COUPON_DICT={
       "price": 135,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "雞汁風味飯(加量不加價)",
           "count": 1,
           "addition_price": 0,
@@ -86510,12 +85820,6 @@ window.COUPON_DICT={
       "coupon_code": 16980,
       "price": 135,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "雞汁風味飯(加量不加價)",
           "count": 1,
@@ -86931,12 +86235,6 @@ window.COUPON_DICT={
       "coupon_code": 27375,
       "price": 135,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "雞汁風味飯(加量不加價)",
           "count": 1,
@@ -90015,12 +89313,6 @@ window.COUPON_DICT={
       "price": 139,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "2入原味蛋撻",
           "count": 1,
           "addition_price": 0,
@@ -90324,12 +89616,6 @@ window.COUPON_DICT={
       "coupon_code": 16301,
       "price": 141,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "2入原味蛋撻",
           "count": 1,
@@ -91195,12 +90481,6 @@ window.COUPON_DICT={
       "price": 145,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "鱈魚圈圈",
           "count": 1,
           "addition_price": 0,
@@ -91272,12 +90552,6 @@ window.COUPON_DICT={
       "coupon_code": 16462,
       "price": 145,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "雙色轉轉QQ球",
           "count": 1,
@@ -91943,12 +91217,6 @@ window.COUPON_DICT={
       "coupon_code": 16357,
       "price": 149,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "薯餅",
           "count": 2,
@@ -93205,12 +92473,6 @@ window.COUPON_DICT={
       "price": 149,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "原味蛋撻",
           "count": 1,
           "addition_price": 0,
@@ -93910,12 +93172,6 @@ window.COUPON_DICT={
       "price": 155,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "爆脆無骨雞腿霸(不辣)",
           "count": 1,
           "addition_price": 0,
@@ -94115,12 +93371,6 @@ window.COUPON_DICT={
       "coupon_code": 16622,
       "price": 156,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "咔啦脆雞(辣)",
           "count": 1,
@@ -94777,12 +94027,6 @@ window.COUPON_DICT={
       "price": 159,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "咔啦脆雞(辣)",
           "count": 1,
           "addition_price": 0,
@@ -94925,12 +94169,6 @@ window.COUPON_DICT={
       "price": 159,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "1顆原味蛋撻 +1份香酥脆薯(小)",
           "count": 1,
           "addition_price": 0,
@@ -95002,12 +94240,6 @@ window.COUPON_DICT={
       "coupon_code": 16383,
       "price": 159,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "咔啦脆雞(辣)",
           "count": 1,
@@ -95114,12 +94346,6 @@ window.COUPON_DICT={
       "price": 159,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "咔啦脆雞(辣)",
           "count": 1,
           "addition_price": 0,
@@ -95225,12 +94451,6 @@ window.COUPON_DICT={
       "price": 159,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "原味脆雞堡(小)",
           "count": 1,
           "addition_price": 0,
@@ -95326,12 +94546,6 @@ window.COUPON_DICT={
       "coupon_code": 16463,
       "price": 159,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "咔啦脆雞(辣)",
           "count": 1,
@@ -95437,12 +94651,6 @@ window.COUPON_DICT={
       "coupon_code": 16467,
       "price": 159,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "咔啦脆雞(辣)",
           "count": 1,
@@ -95790,12 +94998,6 @@ window.COUPON_DICT={
           ]
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "無糖綠茶(小)",
           "count": 1,
           "addition_price": 0,
@@ -95997,12 +95199,6 @@ window.COUPON_DICT={
       "price": 159,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "咔啦脆雞(辣)",
           "count": 1,
           "addition_price": 0,
@@ -96108,12 +95304,6 @@ window.COUPON_DICT={
       "price": 159,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "咔啦脆雞(辣)",
           "count": 1,
           "addition_price": 0,
@@ -96218,12 +95408,6 @@ window.COUPON_DICT={
       "coupon_code": 16689,
       "price": 159,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "咔啦脆雞(辣)",
           "count": 1,
@@ -96551,12 +95735,6 @@ window.COUPON_DICT={
       "coupon_code": 16766,
       "price": 159,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "咔啦脆雞(辣)",
           "count": 1,
@@ -97193,12 +96371,6 @@ window.COUPON_DICT={
       "price": 159,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "咔啦脆雞(辣)",
           "count": 1,
           "addition_price": 0,
@@ -97679,12 +96851,6 @@ window.COUPON_DICT={
           ]
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "無糖綠茶(小)",
           "count": 1,
           "addition_price": 0,
@@ -97774,12 +96940,6 @@ window.COUPON_DICT={
       "coupon_code": 27343,
       "price": 159,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "咔啦脆雞(辣)",
           "count": 1,
@@ -98344,12 +97504,6 @@ window.COUPON_DICT={
       "price": 159,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "原味脆雞堡(小)",
           "count": 1,
           "addition_price": 0,
@@ -98445,12 +97599,6 @@ window.COUPON_DICT={
       "coupon_code": 27424,
       "price": 159,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "原味脆雞堡(小)",
           "count": 1,
@@ -98548,12 +97696,6 @@ window.COUPON_DICT={
       "price": 159,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "原味脆雞堡(小)",
           "count": 1,
           "addition_price": 0,
@@ -98649,12 +97791,6 @@ window.COUPON_DICT={
       "coupon_code": 16104,
       "price": 160,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "2入原味蛋撻",
           "count": 1,
@@ -98752,12 +97888,6 @@ window.COUPON_DICT={
       "price": 160,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "2入原味蛋撻",
           "count": 1,
           "addition_price": 0,
@@ -98853,12 +97983,6 @@ window.COUPON_DICT={
       "coupon_code": 16160,
       "price": 161,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "2入原味蛋撻",
           "count": 1,
@@ -99313,12 +98437,6 @@ window.COUPON_DICT={
       "price": 162,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "4塊上校雞塊+1顆原味蛋撻",
           "count": 1,
           "addition_price": 0,
@@ -99414,12 +98532,6 @@ window.COUPON_DICT={
       "coupon_code": 16963,
       "price": 162,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "雞汁風味飯(加量不加價)",
           "count": 1,
@@ -99523,12 +98635,6 @@ window.COUPON_DICT={
       "price": 162,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "雞汁風味飯(加量不加價)",
           "count": 1,
           "addition_price": 0,
@@ -99630,12 +98736,6 @@ window.COUPON_DICT={
       "coupon_code": 27376,
       "price": 162,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "雞汁風味飯(加量不加價)",
           "count": 1,
@@ -100188,12 +99288,6 @@ window.COUPON_DICT={
       "price": 165,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "4塊上校雞塊+1顆原味蛋撻",
           "count": 1,
           "addition_price": 0,
@@ -100289,12 +99383,6 @@ window.COUPON_DICT={
       "coupon_code": 16460,
       "price": 165,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "黃金超蝦塊",
           "count": 1,
@@ -102385,12 +101473,6 @@ window.COUPON_DICT={
       "price": 169,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "上校雞塊8塊",
           "count": 1,
           "addition_price": 0,
@@ -102928,12 +102010,6 @@ window.COUPON_DICT={
       "coupon_code": 27314,
       "price": 169,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "上校雞塊8塊",
           "count": 1,
@@ -105128,12 +104204,6 @@ window.COUPON_DICT={
       "price": 188,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "咔啦雞腿堡(辣)",
           "count": 1,
           "addition_price": 0,
@@ -105338,12 +104408,6 @@ window.COUPON_DICT={
       "price": 188,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "咔啦脆雞(辣)",
           "count": 1,
           "addition_price": 0,
@@ -105470,12 +104534,6 @@ window.COUPON_DICT={
           ]
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "雞汁風味飯(加量不加價)",
           "count": 1,
           "addition_price": 0,
@@ -105571,12 +104629,6 @@ window.COUPON_DICT={
       "coupon_code": 27388,
       "price": 188,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "雞汁風味飯(加量不加價)",
           "count": 1,
@@ -105679,12 +104731,6 @@ window.COUPON_DICT={
       "coupon_code": 27390,
       "price": 188,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "4雞塊+原蛋+小薯",
           "count": 1,
@@ -105922,12 +104968,6 @@ window.COUPON_DICT={
       "price": 189,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "原味脆雞堡(小)",
           "count": 1,
           "addition_price": 0,
@@ -105958,12 +104998,6 @@ window.COUPON_DICT={
       "coupon_code": 16464,
       "price": 189,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "咔啦脆雞(辣)",
           "count": 1,
@@ -106522,12 +105556,6 @@ window.COUPON_DICT={
           ]
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "上校雞塊4塊",
           "count": 1,
           "addition_price": 0,
@@ -106637,12 +105665,6 @@ window.COUPON_DICT={
               "addition_price": 7
             }
           ]
-        },
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
         },
         {
           "name": "上校雞塊4塊",
@@ -106858,12 +105880,6 @@ window.COUPON_DICT={
           "flavors": []
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "香酥脆薯(小)",
           "count": 1,
           "addition_price": 0,
@@ -106982,12 +105998,6 @@ window.COUPON_DICT={
               "addition_price": 7
             }
           ]
-        },
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
         },
         {
           "name": "2入原味蛋撻",
@@ -107616,12 +106626,6 @@ window.COUPON_DICT={
           ]
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "薯餅",
           "count": 1,
           "addition_price": 0,
@@ -107737,12 +106741,6 @@ window.COUPON_DICT={
               "addition_price": 7
             }
           ]
-        },
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
         },
         {
           "name": "薯餅",
@@ -107979,12 +106977,6 @@ window.COUPON_DICT={
           ]
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "薯餅",
           "count": 2,
           "addition_price": 0,
@@ -108080,12 +107072,6 @@ window.COUPON_DICT={
       "coupon_code": 27391,
       "price": 199,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "咔啦脆雞(辣)",
           "count": 1,
@@ -108299,12 +107285,6 @@ window.COUPON_DICT={
       "coupon_code": 16972,
       "price": 205,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "咔啦脆雞(辣)",
           "count": 1,
@@ -108631,12 +107611,6 @@ window.COUPON_DICT={
           ]
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "無糖綠茶(小)",
           "count": 1,
           "addition_price": 0,
@@ -108914,12 +107888,6 @@ window.COUPON_DICT={
           ]
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "4塊上校雞塊+1顆原味蛋撻",
           "count": 1,
           "addition_price": 0,
@@ -109029,12 +107997,6 @@ window.COUPON_DICT={
               "addition_price": 7
             }
           ]
-        },
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
         },
         {
           "name": "無糖綠茶(小)",
@@ -109207,12 +108169,6 @@ window.COUPON_DICT={
               "addition_price": 7
             }
           ]
-        },
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
         },
         {
           "name": "4塊上校雞塊+1顆原味蛋撻",
@@ -109899,12 +108855,6 @@ window.COUPON_DICT={
           "flavors": []
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "雞汁風味飯(加量不加價)",
           "count": 1,
           "addition_price": 0,
@@ -110108,12 +109058,6 @@ window.COUPON_DICT={
       "coupon_code": 16798,
       "price": 225,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "青花椒醬脆雞飯",
           "count": 1,
@@ -112048,12 +110992,6 @@ window.COUPON_DICT={
       "price": 248,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "爆脆無骨雞腿霸(不辣)",
           "count": 2,
           "addition_price": 0,
@@ -112675,12 +111613,6 @@ window.COUPON_DICT={
       "price": 252,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "2入原味蛋撻",
           "count": 1,
           "addition_price": 0,
@@ -113131,12 +112063,6 @@ window.COUPON_DICT={
       "price": 262,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "原味蛋撻",
           "count": 6,
           "addition_price": 0,
@@ -113245,12 +112171,6 @@ window.COUPON_DICT={
       "coupon_code": 27384,
       "price": 263,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "上校雞塊8塊",
           "count": 1,
@@ -115223,12 +114143,6 @@ window.COUPON_DICT={
       "coupon_code": 27370,
       "price": 282,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "原味蛋撻",
           "count": 6,
@@ -118728,12 +117642,6 @@ window.COUPON_DICT={
           ]
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "4雞塊+原蛋+小薯",
           "count": 1,
           "addition_price": 0,
@@ -119133,12 +118041,6 @@ window.COUPON_DICT={
               "addition_price": 7
             }
           ]
-        },
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
         },
         {
           "name": "4塊上校雞塊+1顆原味蛋撻+10顆雙色轉轉QQ球",
@@ -120942,12 +119844,6 @@ window.COUPON_DICT={
           ]
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "2入原味蛋撻",
           "count": 1,
           "addition_price": 0,
@@ -121049,12 +119945,6 @@ window.COUPON_DICT={
       "coupon_code": 27371,
       "price": 299,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "咔啦脆雞(辣)",
           "count": 2,
@@ -121172,12 +120062,6 @@ window.COUPON_DICT={
       "coupon_code": 27381,
       "price": 299,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "爆脆無骨雞腿霸(不辣)",
           "count": 2,
@@ -122930,12 +121814,6 @@ window.COUPON_DICT={
       "coupon_code": 16306,
       "price": 343,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "原味蛋撻",
           "count": 6,
@@ -124968,12 +123846,6 @@ window.COUPON_DICT={
       "price": 366,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "原味蛋撻",
           "count": 6,
           "addition_price": 0,
@@ -125229,12 +124101,6 @@ window.COUPON_DICT={
       "price": 368,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "原味蛋撻",
           "count": 6,
           "addition_price": 0,
@@ -125270,12 +124136,6 @@ window.COUPON_DICT={
       "coupon_code": 16621,
       "price": 368,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "原味蛋撻",
           "count": 6,
@@ -125741,12 +124601,6 @@ window.COUPON_DICT={
       "price": 368,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "原味蛋撻",
           "count": 6,
           "addition_price": 0,
@@ -125783,12 +124637,6 @@ window.COUPON_DICT={
       "price": 368,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "原味蛋撻",
           "count": 6,
           "addition_price": 0,
@@ -125824,12 +124672,6 @@ window.COUPON_DICT={
       "coupon_code": 27335,
       "price": 368,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "原味蛋撻",
           "count": 6,
@@ -128714,12 +127556,6 @@ window.COUPON_DICT={
           ]
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "4塊上校雞塊+1顆原味蛋撻+10顆雙色轉轉QQ球",
           "count": 1,
           "addition_price": 0,
@@ -129204,12 +128040,6 @@ window.COUPON_DICT={
               "addition_price": 7
             }
           ]
-        },
-        {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
         },
         {
           "name": "4塊上校雞塊+1顆原味蛋撻+10顆雙色轉轉QQ球",
@@ -130840,12 +129670,6 @@ window.COUPON_DICT={
       "price": 427,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 3,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "原味蛋撻",
           "count": 6,
           "addition_price": 0,
@@ -130870,12 +129694,6 @@ window.COUPON_DICT={
       "coupon_code": 16320,
       "price": 428,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "黃金超蝦塊",
           "count": 1,
@@ -131141,12 +129959,6 @@ window.COUPON_DICT={
           ]
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "2入原味蛋撻",
           "count": 1,
           "addition_price": 0,
@@ -131285,12 +130097,6 @@ window.COUPON_DICT={
       "coupon_code": 16305,
       "price": 438,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "爆脆無骨雞腿霸(不辣)",
           "count": 5,
@@ -135013,12 +133819,6 @@ window.COUPON_DICT={
           ]
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "2入原味蛋撻",
           "count": 2,
           "addition_price": 0,
@@ -135241,12 +134041,6 @@ window.COUPON_DICT={
       "price": 555,
       "items": [
         {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "爆脆無骨雞腿霸(不辣)",
           "count": 4,
           "addition_price": 0,
@@ -135362,12 +134156,6 @@ window.COUPON_DICT={
               "addition_price": 7
             }
           ]
-        },
-        {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
         },
         {
           "name": "原味蛋撻",
@@ -135595,12 +134383,6 @@ window.COUPON_DICT={
           ]
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "上校雞塊8塊",
           "count": 1,
           "addition_price": 0,
@@ -135676,12 +134458,6 @@ window.COUPON_DICT={
           ]
         },
         {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
-        },
-        {
           "name": "上校雞塊8塊",
           "count": 1,
           "addition_price": 0,
@@ -135755,12 +134531,6 @@ window.COUPON_DICT={
               "addition_price": 7
             }
           ]
-        },
-        {
-          "name": "義式香草紙包雞",
-          "count": 1,
-          "addition_price": 0,
-          "flavors": []
         },
         {
           "name": "香酥脆薯(大)",
@@ -135933,12 +134703,6 @@ window.COUPON_DICT={
       "coupon_code": 27400,
       "price": 568,
       "items": [
-        {
-          "name": "義式香草紙包雞",
-          "count": 2,
-          "addition_price": 0,
-          "flavors": []
-        },
         {
           "name": "爆脆無骨雞腿霸(不辣)",
           "count": 4,
@@ -137266,5 +136030,5 @@ window.COUPON_DICT={
     }
   ],
   "count": 725,
-  "last_update": "2027-01-01 06:27:22"
+  "last_update": "2027-01-02 07:14:16"
 }
